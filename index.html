@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>PEPS Self-Practice Timer Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="gate-screen" class="screen">
+  <div class="gate-box">
+    <div class="brand">Uprising Test Prep</div>
+    <h1>NBEO Part III PEPS<br>Self-Practice Timer Tool</h1>
+    <p class="muted">Enter the access code from your study guide to continue.</p>
+    <input type="text" id="access-code-input" placeholder="Access Code" autocomplete="off">
+    <button id="gate-submit" class="btn btn-primary">Enter</button>
+    <p id="gate-error" class="error"></p>
+    <p class="fine-print">This tool recreates the real 3-minute observation period and 15-minute
+      station clock so you can rehearse patient encounters and skills stations with a study
+      partner. It is an independent practice aid and is not produced or endorsed by NBEO.</p>
+  </div>
+</div>
+
+<div id="list-screen" class="screen" style="display:none">
+  <header class="app-header">
+    <div>
+      <div class="brand">Uprising Test Prep</div>
+      <h1>PEPS Self-Practice Timer</h1>
+    </div>
+    <div class="header-actions">
+      <a href="flashcards/index.html" target="_blank" class="btn btn-ghost">Flashcards</a>
+    </div>
+  </header>
+
+  <div class="mode-tabs">
+    <button class="mode-tab active" data-mode="cases">75 Patient Encounters</button>
+    <button class="mode-tab" data-mode="skills">2 Skills Stations</button>
+  </div>
+
+  <div id="cases-panel">
+    <div class="filters">
+      <select id="filter-category"><option value="">All Categories</option></select>
+      <span id="case-count" class="muted"></span>
+    </div>
+    <div id="case-list" class="station-list"></div>
+  </div>
+
+  <div id="skills-panel" style="display:none">
+    <div id="skills-list" class="station-list"></div>
+  </div>
+</div>
+
+<div id="case-screen" class="screen" style="display:none">
+  <header class="app-header">
+    <button id="back-from-case" class="btn btn-ghost">&#8592; All Encounters</button>
+    <div id="case-title-header"></div>
+  </header>
+
+  <div class="station-body">
+    <div class="meta-row">
+      <span id="case-category-badge" class="badge"></span>
+    </div>
+
+    <section class="panel timer-panel">
+      <h2>Station Timer</h2>
+      <p class="muted timer-howto">
+        Step 1: review the overview information below and click <strong>Start Observation Timer</strong>
+        (3 minutes), the same information the real exam gives you before a Patient Encounter station.
+        Step 2: when it reaches 0 it switches to the 15-minute encounter timer automatically, or click
+        <strong>Skip to Encounter</strong> if you are ready sooner.
+        Step 3: interview a study partner reading the case history script, review the clinical data,
+        decide on ancillary tests, and write your Assessment and Plan below, out loud if possible.
+        Step 4: only after the encounter timer ends, click <strong>Reveal</strong> to check your work,
+        just like the real exam gives you no feedback until the station is over.
+      </p>
+      <div id="timer-display">3:00</div>
+      <div id="timer-label" class="muted">Observation Period</div>
+      <div class="timer-controls">
+        <button id="timer-start" class="btn btn-primary">Start Observation Timer</button>
+        <button id="timer-reset" class="btn btn-ghost">Reset</button>
+        <button id="timer-skip" class="btn btn-ghost">Skip to Encounter</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Observation Information (3 minutes)</h2>
+      <div id="case-overview"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Your Assessment and Plan</h2>
+      <p class="muted">Write your Assessment (diagnosis + location) and Plan (treatment, referrals,
+        additional testing, patient education, return to clinic) before revealing the model note.</p>
+      <textarea id="candidate-note" rows="8" placeholder="Type your Assessment and Plan here..."></textarea>
+    </section>
+
+    <section class="panel" id="reveal-panel">
+      <button id="reveal-btn" class="btn btn-primary btn-block">Reveal Model Note and Teaching Points</button>
+    </section>
+
+    <section id="answer-section" class="panel answer-section" style="display:none">
+      <h2>Clinical Data (for reference)</h2>
+      <div id="case-clinical-data"></div>
+      <h2>Ancillary Tests</h2>
+      <div id="case-ancillary"></div>
+      <h2>Model Assessment and Plan</h2>
+      <div id="case-model-note"></div>
+      <h2>Teaching Points</h2>
+      <p id="case-teaching-points"></p>
+    </section>
+  </div>
+</div>
+
+<div id="skill-screen" class="screen" style="display:none">
+  <header class="app-header">
+    <button id="back-from-skill" class="btn btn-ghost">&#8592; Skills Stations</button>
+    <div id="skill-title-header"></div>
+  </header>
+
+  <div class="station-body">
+    <section class="panel timer-panel">
+      <h2>Station Timer</h2>
+      <p class="muted timer-howto">
+        Step 1: use your 3-minute observation time to focus your equipment and prepare, the same way
+        the real exam allows. Step 2: perform every scored item below on a willing study partner within
+        the 15-minute station timer, narrating your findings out loud the whole time. Step 3: have your
+        partner check off each item using the Print Partner Checklist button as you go.
+      </p>
+      <div id="skill-timer-display">3:00</div>
+      <div id="skill-timer-label" class="muted">Observation Period</div>
+      <div class="timer-controls">
+        <button id="skill-timer-start" class="btn btn-primary">Start Observation Timer</button>
+        <button id="skill-timer-reset" class="btn btn-ghost">Reset</button>
+        <button id="skill-timer-skip" class="btn btn-ghost">Skip to Station Time</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <p id="skill-overview" class="muted"></p>
+    </section>
+
+    <div id="skill-body"></div>
+
+    <section class="panel">
+      <div id="skill-tally" class="muted"></div>
+    </section>
+
+    <section class="panel">
+      <button id="print-partner-btn" class="btn btn-ghost">Print Partner Checklist</button>
+    </section>
+  </div>
+</div>
+
+<div id="print-area" style="display:none"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

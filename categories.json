@@ -1,0 +1,56 @@
+[
+  {
+    "key": "anterior_segment_disease",
+    "label": "Anterior Segment Disease",
+    "case_count": 8,
+    "flashcard_count": 33
+  },
+  {
+    "key": "binocular_vision",
+    "label": "Binocular Vision",
+    "case_count": 8,
+    "flashcard_count": 33
+  },
+  {
+    "key": "contact_lenses",
+    "label": "Contact Lenses",
+    "case_count": 8,
+    "flashcard_count": 33
+  },
+  {
+    "key": "glaucoma",
+    "label": "Glaucoma",
+    "case_count": 9,
+    "flashcard_count": 34
+  },
+  {
+    "key": "neuro_ophthalmic_disease",
+    "label": "Neuro-Ophthalmic Disease",
+    "case_count": 8,
+    "flashcard_count": 33
+  },
+  {
+    "key": "pediatrics",
+    "label": "Pediatrics",
+    "case_count": 8,
+    "flashcard_count": 33
+  },
+  {
+    "key": "posterior_segment_disease",
+    "label": "Posterior Segment Disease",
+    "case_count": 9,
+    "flashcard_count": 34
+  },
+  {
+    "key": "refraction",
+    "label": "Refraction",
+    "case_count": 8,
+    "flashcard_count": 33
+  },
+  {
+    "key": "systemic_disease",
+    "label": "Systemic Disease",
+    "case_count": 9,
+    "flashcard_count": 34
+  }
+]

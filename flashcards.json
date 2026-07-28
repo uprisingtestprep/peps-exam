@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "domain": "anterior_segment_disease",
+    "front": "Bacterial vs viral conjunctivitis: discharge type?",
+    "back": "Bacterial conjunctivitis produces thick mucopurulent discharge that reaccumulates within minutes of wiping. Viral conjunctivitis produces watery, thin discharge. Discharge quality is one of the fastest bedside differentiators."
+  },
+  {
+    "id": 2,
+    "domain": "anterior_segment_disease",
+    "front": "Key nodal sign of adenoviral conjunctivitis?",
+    "back": "A tender palpable preauricular lymph node on the affected side. This is rare in bacterial conjunctivitis and strongly favors a viral cause. It often accompanies a follicular conjunctival reaction."
+  },
+  {
+    "id": 3,
+    "domain": "anterior_segment_disease",
+    "front": "Papillae vs follicles on tarsal conjunctiva?",
+    "back": "Papillae are vascular, mosaic-like elevations with a central vessel, seen in bacterial and allergic conjunctivitis. Follicles are avascular, dome-shaped, grayish lymphoid nodules typically seen in viral and chlamydial conjunctivitis. Location and vascularity are the key differentiators under slit lamp."
+  },
+  {
+    "id": 4,
+    "domain": "anterior_segment_disease",
+    "front": "Hallmark symptom of allergic conjunctivitis?",
+    "back": "Bilateral itching is the defining symptom, often with watery discharge and chemosis. Seasonal or perennial timing and a personal or family atopy history support the diagnosis. Absence of itching, or a chief complaint that is not itching, should prompt reconsideration of the diagnosis."
+  },
+  {
+    "id": 5,
+    "domain": "anterior_segment_disease",
+    "front": "First line treatment for mild seasonal allergic conjunctivitis?",
+    "back": "A topical dual acting antihistamine and mast cell stabilizer such as olopatadine is first line. Cold compresses and allergen avoidance help symptomatically. Oral antihistamines can be added for systemic allergy symptoms."
+  },
+  {
+    "id": 6,
+    "domain": "anterior_segment_disease",
+    "front": "When is a bacterial culture indicated for conjunctivitis?",
+    "back": "Culture is reserved for hyperacute purulent discharge suggestive of gonococcal infection, neonatal conjunctivitis, contact lens wearers with severe presentation, or cases that fail to respond to first line antibiotic therapy. Most routine bacterial conjunctivitis is treated empirically without culture."
+  },
+  {
+    "id": 7,
+    "domain": "anterior_segment_disease",
+    "front": "Corneal abrasion: first line initial management?",
+    "back": "Prophylactic topical broad spectrum antibiotic ointment or drops, cycloplegic for comfort if significant photophobia, and oral analgesics as needed. Patching is no longer routinely recommended. Contact lens wear should be discontinued until fully healed."
+  },
+  {
+    "id": 8,
+    "domain": "anterior_segment_disease",
+    "front": "Contact lens wearer with corneal abrasion: antibiotic choice?",
+    "back": "Use an antipseudomonal agent such as a fluoroquinolone rather than a standard broad spectrum agent. This covers the higher risk of Pseudomonas infection associated with contact lens wear. Follow up within 24 to 48 hours to confirm healing without infiltrate."
+  },
+  {
+    "id": 9,
+    "domain": "anterior_segment_disease",
+    "front": "Dendritic ulcer: classic appearance?",
+    "back": "A branching linear lesion with terminal bulbs at the ends that stains brightly with fluorescein and has heaped up swollen borders that stain with rose bengal. This appearance is pathognomonic for herpes simplex epithelial keratitis. Corneal sensation is often reduced over the lesion."
+  },
+  {
+    "id": 10,
+    "domain": "anterior_segment_disease",
+    "front": "Herpes simplex epithelial keratitis: treatment and one absolute contraindication?",
+    "back": "Treat with topical antiviral such as trifluridine or oral acyclovir/valacyclovir. Topical corticosteroids are contraindicated in active epithelial disease because they can worsen viral replication and progression. Steroids are reserved for stromal disease under antiviral cover."
+  },
+  {
+    "id": 11,
+    "domain": "anterior_segment_disease",
+    "front": "Herpes zoster ophthalmicus: what sign predicts ocular involvement?",
+    "back": "Hutchinson sign, vesicles on the tip or side of the nose, predicts a high likelihood of ocular involvement because the nasociliary nerve supplies both regions. Any patient with this sign needs a thorough eye exam. Ocular findings can include keratitis, uveitis, and scleritis."
+  },
+  {
+    "id": 12,
+    "domain": "anterior_segment_disease",
+    "front": "Red flags in a corneal infiltrate that mandate urgent referral or culture?",
+    "back": "Central location, size greater than 1 to 2 mm, significant anterior chamber reaction, epithelial defect over the infiltrate, and multiple or satellite lesions are red flags. These features suggest microbial keratitis rather than a sterile infiltrate. Rapid progression or contact lens wear also raises concern."
+  },
+  {
+    "id": 13,
+    "domain": "anterior_segment_disease",
+    "front": "Sterile contact lens related infiltrate vs microbial keratitis: key differences?",
+    "back": "Sterile infiltrates are typically small, peripheral, multiple, with minimal epithelial defect and mild pain. Microbial keratitis tends to be central, larger, single, with an epithelial defect, significant pain, and anterior chamber reaction. When uncertain, treat as infectious and monitor closely."
+  },
+  {
+    "id": 14,
+    "domain": "anterior_segment_disease",
+    "front": "Empiric treatment for presumed bacterial microbial keratitis?",
+    "back": "Fortified or commercial fluoroquinolone drops given at high frequency, often hourly around the clock initially, then tapered based on response. Severe or central ulcers may need fortified vancomycin and tobramycin. Culture should be obtained before starting antibiotics when the presentation is severe."
+  },
+  {
+    "id": 15,
+    "domain": "anterior_segment_disease",
+    "front": "Episcleritis: hallmark differentiator from scleritis?",
+    "back": "Episcleritis is typically painless or mildly tender with a sectoral pink appearance, and the injected vessels blanch with topical phenylephrine. Scleritis is deeply painful, often wakes the patient at night, and the vessels do not blanch with phenylephrine. Scleritis also has a violaceous hue in daylight."
+  },
+  {
+    "id": 16,
+    "domain": "anterior_segment_disease",
+    "front": "Scleritis: what systemic workup is indicated?",
+    "back": "Roughly half of scleritis cases are associated with an underlying systemic autoimmune disease such as rheumatoid arthritis, granulomatosis with polyangiitis, or lupus. Workup includes CBC, ESR, CRP, RF, ANA, and ANCA along with a rheumatology referral. Necrotizing scleritis especially demands urgent systemic evaluation."
+  },
+  {
+    "id": 17,
+    "domain": "anterior_segment_disease",
+    "front": "Blepharitis: anterior vs posterior classification?",
+    "back": "Anterior blepharitis affects the lash line and follicles, commonly staphylococcal or seborrheic, with collarettes or greasy scale on lashes. Posterior blepharitis involves the meibomian glands, presenting with gland capping, thickened secretions, and telangiectasia along the lid margin. Many patients have a mixed presentation."
+  },
+  {
+    "id": 18,
+    "domain": "anterior_segment_disease",
+    "front": "MGD management ladder, first steps?",
+    "back": "Warm compresses with lid massage and lid hygiene are first line, often combined with omega-3 supplementation. Artificial tears address associated evaporative dry eye. Persistent cases may add topical azithromycin or oral doxycycline for anti-inflammatory effect on gland secretions."
+  },
+  {
+    "id": 19,
+    "domain": "anterior_segment_disease",
+    "front": "Pterygium: when is surgical referral indicated?",
+    "back": "Refer when the pterygium threatens to encroach on the visual axis, induces significant astigmatism, causes chronic irritation unresponsive to lubrication, or shows documented growth. Bare sclera excision alone has high recurrence, so conjunctival autograft is the preferred technique. Sun and UV protection help slow progression."
+  },
+  {
+    "id": 20,
+    "domain": "anterior_segment_disease",
+    "front": "Pinguecula vs pterygium: key distinguishing feature?",
+    "back": "A pinguecula is a yellowish nasal or temporal conjunctival deposit that does not cross onto the cornea. A pterygium is a fibrovascular growth that extends onto the corneal surface. Both are associated with UV exposure but only the pterygium threatens vision through corneal involvement."
+  },
+  {
+    "id": 21,
+    "domain": "anterior_segment_disease",
+    "front": "Subconjunctival hemorrhage: when does it need further workup?",
+    "back": "Recurrent or bilateral hemorrhages without trauma warrant checking blood pressure and a bleeding or clotting workup including review of anticoagulant use. A single isolated hemorrhage in an otherwise healthy patient needs only reassurance since it resolves in one to two weeks. Trauma related hemorrhage should prompt a full globe exam to rule out rupture."
+  },
+  {
+    "id": 22,
+    "domain": "anterior_segment_disease",
+    "front": "Subconjunctival hemorrhage: standard patient counseling?",
+    "back": "Explain that blood pools under the clear conjunctiva and looks alarming but is painless and does not affect vision. It resolves spontaneously over one to two weeks as the blood is reabsorbed, changing color like a bruise. Artificial tears can be used for mild irritation, no other treatment is needed."
+  },
+  {
+    "id": 23,
+    "domain": "anterior_segment_disease",
+    "front": "Anterior uveitis: classic slit lamp signs?",
+    "back": "Cell and flare in the anterior chamber, ciliary flush, and possibly keratic precipitates on the corneal endothelium define the exam. Posterior synechiae, where the iris adheres to the lens, may be present in more severe or chronic cases. Photophobia and a smaller pupil on the affected eye are common associated findings."
+  },
+  {
+    "id": 24,
+    "domain": "anterior_segment_disease",
+    "front": "Anterior uveitis: standard first line treatment?",
+    "back": "Topical corticosteroid such as prednisolone acetate to reduce inflammation, dosed frequently at first and tapered as the anterior chamber quiets. A cycloplegic agent such as cyclopentolate or homatropine relieves pain from ciliary spasm and helps prevent synechiae. Underlying systemic causes should be considered if recurrent or bilateral."
+  },
+  {
+    "id": 25,
+    "domain": "anterior_segment_disease",
+    "front": "Granulomatous vs nongranulomatous uveitis: keratic precipitate appearance?",
+    "back": "Granulomatous uveitis shows large greasy mutton fat keratic precipitates and may have iris nodules. Nongranulomatous uveitis shows fine, small, dust-like keratic precipitates. Granulomatous disease raises suspicion for sarcoidosis, tuberculosis, or syphilis."
+  },
+  {
+    "id": 26,
+    "domain": "anterior_segment_disease",
+    "front": "HLA-B27 associated anterior uveitis: typical presentation pattern?",
+    "back": "Presents as acute, unilateral, recurrent, nongranulomatous anterior uveitis often alternating between eyes over time. It is associated with ankylosing spondylitis, reactive arthritis, psoriatic arthritis, and inflammatory bowel disease. A history of back pain or joint symptoms should be specifically asked about."
+  },
+  {
+    "id": 27,
+    "domain": "anterior_segment_disease",
+    "front": "Fluorescein staining pattern of herpes zoster pseudodendrites vs true herpes simplex dendrites?",
+    "back": "Zoster pseudodendrites are heaped up plaque-like lesions that stain less centrally and lack the true terminal bulbs seen in herpes simplex dendrites. Herpes simplex dendrites show a defined ulcerated branching pattern with terminal bulbs and central staining. This distinction guides antiviral selection and prognosis discussion."
+  },
+  {
+    "id": 28,
+    "domain": "anterior_segment_disease",
+    "front": "Referral timeframe rule for suspected microbial keratitis?",
+    "back": "Same day evaluation and treatment initiation is required given the risk of rapid stromal melting and permanent scarring or perforation. Any delay increases risk of vision loss, especially with central lesions or contact lens associated Pseudomonas infection. Do not defer treatment pending culture results in a rapidly progressing case."
+  },
+  {
+    "id": 29,
+    "domain": "anterior_segment_disease",
+    "front": "Neonatal conjunctivitis timing clue: chlamydial vs gonococcal?",
+    "back": "Gonococcal conjunctivitis presents earlier, typically within the first 2 to 5 days of life, with severe hyperacute purulent discharge and chemosis. Chlamydial conjunctivitis presents later, around 5 to 14 days, with a milder mucopurulent discharge. Both require systemic rather than only topical treatment."
+  },
+  {
+    "id": 30,
+    "domain": "anterior_segment_disease",
+    "front": "Toxic conjunctivitis from chronic topical medication use: key clinical clue?",
+    "back": "Chronic follicular conjunctivitis, punctate epithelial erosions, and worsening symptoms despite ongoing treatment suggest toxicity from preservatives such as benzalkonium chloride or the medication itself. Symptoms improve when the offending drop is discontinued. This should be considered in any glaucoma or chronic drop user with unexplained irritation."
+  },
+  {
+    "id": 31,
+    "domain": "anterior_segment_disease",
+    "front": "Thygeson superficial punctate keratitis: distinguishing features?",
+    "back": "Multiple small, gray-white, slightly elevated epithelial lesions scattered across the central cornea, often bilateral and chronic with remissions and exacerbations. Minimal conjunctival injection distinguishes it from an acute infectious process. Low dose topical corticosteroid or cyclosporine can manage symptomatic flares."
+  },
+  {
+    "id": 32,
+    "domain": "anterior_segment_disease",
+    "front": "Marginal keratitis (staphylococcal hypersensitivity): key differentiating feature from microbial keratitis?",
+    "back": "Marginal keratitis shows a small peripheral infiltrate separated from the limbus by a clear zone, with only mild pain and minimal anterior chamber reaction, associated with blepharitis. Microbial keratitis is typically more central, associated with an epithelial defect over the infiltrate, and causes significant pain. Marginal keratitis usually responds well to a combination antibiotic-steroid along with lid hygiene."
+  },
+  {
+    "id": 33,
+    "domain": "anterior_segment_disease",
+    "front": "Chemical burn: single most important immediate step regardless of substance?",
+    "back": "Immediate and copious irrigation with saline or clean water for at least 15 to 30 minutes before any further examination or history taking. Check and neutralize pH with litmus paper after irrigation, repeating irrigation until pH is neutral. Alkali burns generally cause deeper penetration and worse prognosis than acid burns."
+  },
+  {
+    "id": 34,
+    "domain": "binocular_vision",
+    "front": "Convergence insufficiency: core diagnostic criteria?",
+    "back": "Receded near point of convergence, typically greater than 6 cm break, combined with reduced positive fusional vergence at near below expected norms. Exophoria at near that is greater than at distance supports the diagnosis. Symptoms of eye strain, diplopia, or headaches with near work are usually present."
+  },
+  {
+    "id": 35,
+    "domain": "binocular_vision",
+    "front": "Convergence insufficiency: first line treatment?",
+    "back": "Office-based vision therapy with home reinforcement is the evidence-based first line treatment, shown superior to pencil push-ups alone in the CITT studies. Base-in prism reading glasses are an alternative for patients unable to do therapy, since base-in prism reduces the near convergence demand and relieves symptoms. Base-out prism is not indicated since it would increase rather than reduce the convergence demand."
+  },
+  {
+    "id": 36,
+    "domain": "binocular_vision",
+    "front": "Normal near point of convergence value?",
+    "back": "Normal NPC break is typically 5 cm or less from the eye, with a recovery point slightly further out. A receded NPC beyond 6 to 10 cm is considered abnormal and supports convergence insufficiency. Always repeat the measurement 3 times to check for fatigue-related recession."
+  },
+  {
+    "id": 37,
+    "domain": "binocular_vision",
+    "front": "Accommodative insufficiency: defining finding?",
+    "back": "Reduced amplitude of accommodation compared to age-expected norms using Hofstetter's formula, along with reduced accommodative facility and blur at near. Symptoms include blurred near vision, asthenopia, and difficulty sustaining near tasks. It is distinguished from presbyopia by patient age being younger than expected for reduced amplitude."
+  },
+  {
+    "id": 38,
+    "domain": "binocular_vision",
+    "front": "Hofstetter's formula for minimum amplitude of accommodation?",
+    "back": "Minimum amplitude equals 15 minus one quarter of the patient's age in years. This gives an expected lower limit for a given age when interpreting push-up or minus lens amplitude testing. A measured amplitude well below this expected minimum supports accommodative insufficiency."
+  },
+  {
+    "id": 39,
+    "domain": "binocular_vision",
+    "front": "Accommodative infacility: how is it tested and what defines abnormal?",
+    "back": "Tested with plus and minus 2.00 flipper lenses at near while the patient reports clear focus, counting cycles per minute. Normal is roughly 8 or more cycles per minute monocularly for adults, with difficulty clearing the minus lens side often noted in infacility. Difficulty on the plus side instead suggests a different accommodative or convergence issue."
+  },
+  {
+    "id": 40,
+    "domain": "binocular_vision",
+    "front": "Intermittent exotropia classification by Duane: basic vs divergence excess?",
+    "back": "Basic type shows roughly equal deviation at distance and near. Divergence excess shows significantly greater exodeviation at distance than near, though a monocular occlusion test can reveal a pseudo-divergence excess if near deviation increases after patching one eye for 30 to 60 minutes. True divergence excess persists even after the patch test."
+  },
+  {
+    "id": 41,
+    "domain": "binocular_vision",
+    "front": "Newcastle Control Score: what does it assess?",
+    "back": "It grades the control of intermittent exotropia by combining a parent-reported symptom score with a clinician-observed control score during distance and near fixation. Higher scores indicate poorer control and support a decision toward surgical or more aggressive management. It helps standardize monitoring of intermittent exotropia over time."
+  },
+  {
+    "id": 42,
+    "domain": "binocular_vision",
+    "front": "Accommodative esotropia: what refractive finding is classic and what is first line treatment?",
+    "back": "Classic finding is significant hyperopia, often plus 3.00 diopters or greater, where uncorrected hyperopia drives excess accommodative convergence. First line treatment is full cycloplegic refraction prescribed in glasses, which often eliminates or significantly reduces the esotropia. If esotropia persists at near despite distance correction, a high AC/A ratio type may need bifocal add."
+  },
+  {
+    "id": 43,
+    "domain": "binocular_vision",
+    "front": "High AC/A ratio accommodative esotropia: how does near deviation compare to distance, and what is the treatment?",
+    "back": "Esotropia is significantly greater at near than at distance even with full hyperopic correction in place, reflecting an abnormally high accommodative convergence to accommodation ratio. Treatment is typically a bifocal add to reduce the accommodative demand at near. Miotics are an older alternative rarely used today."
+  },
+  {
+    "id": 44,
+    "domain": "binocular_vision",
+    "front": "Three step test: what does each step isolate?",
+    "back": "Step one identifies which eye is hypertropic in primary gaze. Step two determines whether the hypertropia worsens in right or left gaze, identifying the field of action. Step three determines whether it worsens on head tilt to the right or left, isolating the specific paretic muscle."
+  },
+  {
+    "id": 45,
+    "domain": "binocular_vision",
+    "front": "Superior oblique palsy: three step test result pattern?",
+    "back": "Right hypertropia that worsens in left gaze and worsens further on right head tilt localizes to a right superior oblique palsy. The hypertropia worsening on ipsilateral head tilt (Bielschowsky sign) is the classic confirmatory finding. Patients often adopt a head tilt away from the affected side to minimize diplopia."
+  },
+  {
+    "id": 46,
+    "domain": "binocular_vision",
+    "front": "Superior oblique palsy: characteristic head posture?",
+    "back": "Patients tilt the head away from the side of the palsy, turn the face toward the unaffected side, and may have a slight chin depression. This head posture minimizes the vertical and torsional diplopia caused by the palsy. Longstanding head tilt can be confirmed by old photographs showing the posture predates the current presentation."
+  },
+  {
+    "id": 47,
+    "domain": "binocular_vision",
+    "front": "Congenital vs acquired superior oblique palsy: how to differentiate?",
+    "back": "Congenital cases show large vertical fusional vergence amplitudes on prism testing, since the palsy has been compensated for since childhood, along with facial asymmetry and old photos showing a longstanding head tilt. Acquired cases show normal or reduced vertical fusional vergence and recent onset diplopia. This distinction changes urgency of neuroimaging and other systemic workup."
+  },
+  {
+    "id": 48,
+    "domain": "binocular_vision",
+    "front": "Convergence excess: how does near esophoria compare to distance, and what is the treatment?",
+    "back": "Esophoria or esotropia is significantly greater at near than at distance with a normal or only mildly elevated AC/A ratio. First line treatment is a plus add for near work, often combined with vision therapy for accommodative and vergence skills. This differs from high AC/A esotropia mainly in overall magnitude and underlying refractive profile."
+  },
+  {
+    "id": 49,
+    "domain": "binocular_vision",
+    "front": "CN VI (abducens) palsy: diplopia pattern?",
+    "back": "Uncrossed horizontal diplopia that worsens in the direction of gaze toward the affected side, due to weakness of the lateral rectus and limited abduction. The eye may show an esotropia in primary gaze that increases on attempted gaze toward the paretic side. Patients often adopt a face turn toward the affected side to minimize diplopia."
+  },
+  {
+    "id": 50,
+    "domain": "binocular_vision",
+    "front": "Isolated CN VI palsy in an adult: most important next step?",
+    "back": "Rule out vasculopathic risk factors first such as diabetes and hypertension, but any patient under 50, with additional neurologic signs, or without vasculopathic risk factors needs urgent neuroimaging to rule out an intracranial mass or aneurysm. Papilledema with a CN VI palsy suggests raised intracranial pressure rather than a focal lesion. Isolated palsies in older vasculopathic patients are typically observed for spontaneous resolution over 3 to 6 months."
+  },
+  {
+    "id": 51,
+    "domain": "binocular_vision",
+    "front": "CN III palsy: pupil involvement significance?",
+    "back": "A pupil-involving CN III palsy with a dilated, poorly reactive pupil is considered a compressive lesion such as a posterior communicating artery aneurysm until proven otherwise and needs emergent neuroimaging. A pupil-sparing CN III palsy in a vasculopathic adult more often reflects a microvascular ischemic cause. The classic presentation includes ptosis, exotropia, and hypotropia with the eye down and out."
+  },
+  {
+    "id": 52,
+    "domain": "binocular_vision",
+    "front": "CN IV palsy vs CN VI palsy: diplopia direction difference?",
+    "back": "CN IV palsy causes vertical and torsional diplopia that worsens on downgaze and head tilt toward the affected side. CN VI palsy causes purely horizontal diplopia that worsens on lateral gaze toward the affected side. Torsion is a key feature separating trochlear from abducens involvement."
+  },
+  {
+    "id": 53,
+    "domain": "binocular_vision",
+    "front": "Vision therapy: what does positive fusional vergence (PFV) measure and why does it matter in convergence insufficiency?",
+    "back": "PFV measures the eyes' ability to converge further using base-out prism while maintaining single clear vision, reflecting fusional reserve for near work. Reduced PFV alongside a receded NPC confirms convergence insufficiency rather than simple exophoria alone. Building PFV through therapy directly targets the patient's symptomatic deficit."
+  },
+  {
+    "id": 54,
+    "domain": "binocular_vision",
+    "front": "Sheard's criterion: what does it predict?",
+    "back": "It predicts symptomatic risk when the fusional reserve in the direction opposite the phoria is less than twice the magnitude of the phoria itself. If PFV is less than twice the near exophoria, the patient is likely to be symptomatic. It guides whether prism or vision therapy is warranted for a given phoria magnitude."
+  },
+  {
+    "id": 55,
+    "domain": "binocular_vision",
+    "front": "Fusional vergence testing: normal expected base-in and base-out ranges at near?",
+    "back": "Approximate normal base-out (convergence) at near is about 15 prism diopters blur to 21 break with 11 recovery. Approximate normal base-in (divergence) at near is about 13 blur to 21 break with 13 recovery. These norms provide reference points when judging whether a patient's fusional reserves are reduced."
+  },
+  {
+    "id": 56,
+    "domain": "binocular_vision",
+    "front": "Vision therapy home reinforcement tool for convergence insufficiency: what is it and its limitation as monotherapy?",
+    "back": "Pencil push-ups involve moving a target toward the nose while maintaining single vision, used as a home exercise for convergence. Studies from the CITT trial showed pencil push-ups alone are less effective than office-based vision therapy with home reinforcement. It remains a reasonable adjunct but should not be the sole treatment for symptomatic convergence insufficiency."
+  },
+  {
+    "id": 57,
+    "domain": "binocular_vision",
+    "front": "Divergence insufficiency: presentation and distinguishing feature from CN VI palsy?",
+    "back": "Presents as esotropia greater at distance than near with comitant deviation across gaze positions, unlike the incomitant pattern of a CN VI palsy that worsens specifically in the direction of the paretic muscle. Abduction is full in divergence insufficiency. It can occur idiopathically or be associated with age-related sagging eye syndrome."
+  },
+  {
+    "id": 58,
+    "domain": "binocular_vision",
+    "front": "Basic exophoria vs convergence insufficiency: key distinguishing exam findings?",
+    "back": "Basic exophoria shows roughly equal deviation at distance and near with normal NPC and normal fusional vergence ranges. Convergence insufficiency specifically shows exophoria greater at near, a receded NPC, and reduced positive fusional vergence at near. The distinction determines whether convergence-specific therapy is indicated."
+  },
+  {
+    "id": 59,
+    "domain": "binocular_vision",
+    "front": "Amblyopia associated with strabismus: what type of amblyopia results and how is fixation preference tested?",
+    "back": "Constant unilateral strabismus, especially esotropia, typically produces strabismic amblyopia in the deviating eye from chronic suppression. Fixation preference is tested using the 10 prism diopter base-down test or simple cover test observation of which eye consistently takes up fixation. A strong, unequal fixation preference in a young child indicates a higher amblyopia risk needing prompt patching therapy."
+  },
+  {
+    "id": 60,
+    "domain": "binocular_vision",
+    "front": "Diplopia testing: how does Maddox rod help differentiate vertical deviations from horizontal ones?",
+    "back": "A Maddox rod turns a point light into a line perpendicular to the rod's cylinder axis, letting the examiner isolate and measure vertical or horizontal deviations independently by rotating the rod's orientation. It separates phoria measurement into its horizontal and torsional/vertical components more precisely than cover test alone. It is especially useful for quantifying small vertical deviations like those from a superior oblique palsy."
+  },
+  {
+    "id": 61,
+    "domain": "binocular_vision",
+    "front": "Vergence facility testing: what does it assess and typical normal value?",
+    "back": "Vergence facility uses alternating base-in and base-out prism (commonly 3 base-out and 12 base-in) while the patient reports clear single vision, measuring cycles per minute. Normal is roughly 15 or more cycles per minute at near for adults. Reduced facility suggests a vergence-based binocular dysfunction contributing to near symptoms."
+  },
+  {
+    "id": 62,
+    "domain": "binocular_vision",
+    "front": "Convergence excess vs high AC/A accommodative esotropia: how do they differ in severity and management goal?",
+    "back": "Convergence excess describes a milder phoria-level near esodeviation managed with plus add and vergence therapy. High AC/A accommodative esotropia describes a true esotropia at near despite full hyperopic correction, managed primarily with a bifocal add to control the tropia itself. Both share the underlying mechanism of excess accommodative convergence relative to accommodation."
+  },
+  {
+    "id": 63,
+    "domain": "binocular_vision",
+    "front": "Suppression testing: what is the Worth 4 dot test used for?",
+    "back": "It evaluates fusion, suppression, and diplopia by having the patient view 4 illuminated dots through red-green glasses; seeing 2 red suggests suppression of the green-seeing eye and seeing 3 green suggests suppression of the red-seeing eye. Seeing 5 dots indicates diplopia rather than fusion. It is performed at both distance and near since suppression can vary by testing distance."
+  },
+  {
+    "id": 64,
+    "domain": "binocular_vision",
+    "front": "Stereopsis testing: what does reduced stereoacuity in a strabismic patient suggest clinically?",
+    "back": "Reduced or absent stereoacuity suggests disrupted binocular single vision, commonly from longstanding strabismus, amblyopia, or suppression. Gross stereopsis tests like Titmus or Randot help quantify the degree of binocular cooperation present. Good stereoacuity is a favorable prognostic sign for successful vision therapy or surgical alignment outcomes."
+  },
+  {
+    "id": 65,
+    "domain": "binocular_vision",
+    "front": "Prism adaptation: why might a measured phoria change with prolonged prism wear before surgical planning?",
+    "back": "The visual system can neurologically adapt to a prism by shifting the underlying phoria to reveal a larger true deviation than initially measured, a phenomenon relevant to planning strabismus surgery dosing. Fresnel prism trials over days to weeks can uncover this hidden angle. Ignoring prism adaptation risks undercorrecting the deviation at surgery."
+  },
+  {
+    "id": 66,
+    "domain": "binocular_vision",
+    "front": "General referral rule for new onset diplopia in an adult: when is it urgent versus routine?",
+    "back": "New onset diplopia with pain, pupil involvement, other neurologic signs, or in a patient under 50 without vasculopathic risk factors warrants urgent same day neurologic evaluation and imaging. Isolated, painless, pupil-sparing palsies in older vasculopathic patients can often be monitored with follow up in days to weeks. Any progression or new symptoms during observation should prompt immediate escalation."
+  },
+  {
+    "id": 67,
+    "domain": "contact_lenses",
+    "front": "Overnight contact lens wear: how much does it increase microbial keratitis risk?",
+    "back": "Sleeping in contact lenses increases the risk of microbial keratitis roughly 5 to 10 times compared to daily wear alone. Risk rises further with each additional consecutive night of wear. Silicone hydrogel materials improved oxygen transmission but did not eliminate this elevated infection risk."
+  },
+  {
+    "id": 68,
+    "domain": "contact_lenses",
+    "front": "Main risk factors for contact lens related microbial keratitis?",
+    "back": "Overnight wear, poor hygiene and noncompliance with replacement schedules, use of tap water for rinsing or storage, smoking, and prior corneal disease are the main risk factors. Extended wear schedules amplify risk beyond daily disposable use. Reduced tear exchange from poorly fitted lenses also contributes."
+  },
+  {
+    "id": 69,
+    "domain": "contact_lenses",
+    "front": "CLARE (contact lens acute red eye): typical presentation?",
+    "back": "Sudden onset of a painful red eye upon awakening after overnight lens wear, often with mild to moderate pain, watering, and peripheral or mid-peripheral subepithelial infiltrates without a significant epithelial defect. It is a sterile inflammatory response to accumulated bacterial toxins under the lens. Symptoms typically resolve quickly once lens wear is discontinued."
+  },
+  {
+    "id": 70,
+    "domain": "contact_lenses",
+    "front": "CLARE vs infectious microbial keratitis: key differentiators?",
+    "back": "CLARE typically presents with an intact epithelium over the infiltrate, minimal anterior chamber reaction, and rapid improvement within days of stopping lens wear. Infectious keratitis usually has an epithelial defect overlying the infiltrate, more significant pain, and can worsen without antibiotic treatment. When any doubt exists, treat empirically as infectious given the higher stakes of missing a true infection."
+  },
+  {
+    "id": 71,
+    "domain": "contact_lenses",
+    "front": "CLARE: appropriate management?",
+    "back": "Discontinue contact lens wear immediately and manage supportively, since it is a sterile reaction rather than a true infection. Close follow up within 24 to 48 hours confirms resolution and rules out a misdiagnosed infectious process. Refitting can be considered later, often with a switch away from overnight wear."
+  },
+  {
+    "id": 72,
+    "domain": "contact_lenses",
+    "front": "Giant papillary conjunctivitis (GPC): classic cause and symptoms?",
+    "back": "Chronic mechanical and immune irritation from a foreign body, most often a soft contact lens surface or lens deposits, causes large cobblestone papillae on the upper tarsal conjunctiva. Symptoms include itching, mucous discharge, increased lens awareness, and lens intolerance. Reduced wearing time and increasing lens movement complaints are common early clues."
+  },
+  {
+    "id": 73,
+    "domain": "contact_lenses",
+    "front": "GPC: first line management steps?",
+    "back": "Reduce or discontinue lens wear temporarily, switch to a fresh lens with more frequent replacement such as daily disposables, and improve lens hygiene to reduce deposit buildup. Topical mast cell stabilizers or combination antihistamine/mast cell stabilizers help control the inflammatory component. Severe cases may need a short course of topical steroid before resuming lens wear."
+  },
+  {
+    "id": 74,
+    "domain": "contact_lenses",
+    "front": "Corneal neovascularization from contact lens wear: primary underlying cause?",
+    "back": "Chronic corneal hypoxia from insufficient oxygen transmission through the lens, worsened by tight fit, extended wear, or low Dk/t materials, drives new vessel ingrowth from the limbus. Vessels extending more than 1 to 2 mm into clear cornea are considered significant and warrant intervention. Switching to a higher oxygen permeable material or reducing wear time addresses the cause."
+  },
+  {
+    "id": 75,
+    "domain": "contact_lenses",
+    "front": "Corneal neovascularization: when does it become vision threatening?",
+    "back": "It becomes concerning when vessels approach or cross the visual axis, or when associated lipid exudation or corneal edema develops. Established vessels can persist as ghost vessels even after the hypoxic stimulus is removed and may hemorrhage on reactivation. Refitting into a higher Dk lens or converting to daily wear is indicated once significant neovascularization is noted."
+  },
+  {
+    "id": 76,
+    "domain": "contact_lenses",
+    "front": "Contact lens related dry eye: main contributing mechanisms?",
+    "back": "The lens disrupts the tear film by increasing evaporation, splitting the tear film into pre-lens and post-lens layers, and can reduce corneal sensation over time which blunts the blink reflex. Preserved solutions and lens deposits also contribute to ocular surface irritation. Symptoms often worsen toward the end of the wearing day as the tear film destabilizes further."
+  },
+  {
+    "id": 77,
+    "domain": "contact_lenses",
+    "front": "Contact lens related dry eye: management options?",
+    "back": "Non-preserved rewetting drops used during wear, switching to a lens material with better wettability or a daily disposable modality, and limiting total wearing time can help. Treating any underlying meibomian gland dysfunction with lid hygiene improves the lipid layer supporting the tear film. Punctal plugs are reserved for more significant dry eye not responding to conservative measures."
+  },
+  {
+    "id": 78,
+    "domain": "contact_lenses",
+    "front": "SICK syndrome: what does it stand for and what causes it?",
+    "back": "SICK syndrome stands for solution induced corneal keratopathy, caused by sensitivity or toxic reaction to preservatives in multipurpose solutions, most classically polyquaternium-1 or similar preservatives with silicone hydrogel lenses. It presents as diffuse punctate corneal staining that appears in a pattern related to solution exposure and lens material interaction. Switching to a hydrogen peroxide based or preservative-free system typically resolves it."
+  },
+  {
+    "id": 79,
+    "domain": "contact_lenses",
+    "front": "SICK syndrome: characteristic staining pattern and management?",
+    "back": "Diffuse, often central or paracentral, superficial punctate keratitis develops days after starting a new solution or lens material combination, without significant pain or discharge. Management is discontinuing the offending solution and switching to a peroxide-based or different preservative system. Symptoms and staining typically resolve within days once the incompatible solution is removed."
+  },
+  {
+    "id": 80,
+    "domain": "contact_lenses",
+    "front": "Corneal warpage: what is it and how is it diagnosed?",
+    "back": "Corneal warpage is an induced irregular corneal shape distortion from chronic contact lens wear, especially rigid lenses, causing unstable or reduced best corrected vision and irregular astigmatism on topography. It is diagnosed by comparing corneal topography over time after lens discontinuation, showing progressive normalization. It must be distinguished from true keratoconus since warpage resolves with time off the lens."
+  },
+  {
+    "id": 81,
+    "domain": "contact_lenses",
+    "front": "Corneal warpage: how long should lens wear be stopped before refitting or refractive surgery evaluation?",
+    "back": "Soft lens wearers typically need several days to a few weeks off lenses, while rigid gas permeable wearers may need several weeks to months depending on wear duration and lens fit history. Serial topography should show stability before finalizing a new refraction or surgical plan. Refitting or surgery based on an unstable warped cornea risks an inaccurate result."
+  },
+  {
+    "id": 82,
+    "domain": "contact_lenses",
+    "front": "Acanthamoeba keratitis: classic red flag symptom out of proportion to signs?",
+    "back": "Severe pain that is disproportionate to the relatively mild clinical appearance early in the disease course is a classic red flag. A history of exposure to tap water, swimming, hot tubs, or well water while wearing lenses raises suspicion. Radial perineural infiltrates are a more specific but later finding."
+  },
+  {
+    "id": 83,
+    "domain": "contact_lenses",
+    "front": "Acanthamoeba keratitis: why is it commonly misdiagnosed initially?",
+    "back": "Early presentation can mimic herpes simplex keratitis with pseudodendrites and mild findings, leading to inappropriate antiviral treatment while the infection progresses. The organism is difficult to culture with standard bacterial media, requiring special culture on non-nutrient agar with E coli overlay or confocal microscopy for detection. Delayed diagnosis significantly worsens visual prognosis, so any poor response to standard antiviral or antibacterial treatment should raise suspicion."
+  },
+  {
+    "id": 84,
+    "domain": "contact_lenses",
+    "front": "Acanthamoeba keratitis: appropriate diagnostic workup when suspected?",
+    "back": "Corneal scraping for culture on non-nutrient agar with an E coli overlay along with confocal microscopy to visualize cysts is the standard workup. Biopsy may be needed if scraping is nondiagnostic and suspicion remains high. Early referral to a cornea specialist is warranted given the difficulty of diagnosis and treatment."
+  },
+  {
+    "id": 85,
+    "domain": "contact_lenses",
+    "front": "Orthokeratology: primary risk that must be counseled on before fitting?",
+    "back": "Overnight orthokeratology carries an elevated risk of microbial keratitis, similar in magnitude to other overnight lens wear modalities, including reports specifically linked to Acanthamoeba and Pseudomonas. Strict lens hygiene and avoidance of tap water rinsing must be emphasized at every visit. Patients need clear same day contact instructions for any red, painful, or light sensitive eye."
+  },
+  {
+    "id": 86,
+    "domain": "contact_lenses",
+    "front": "Orthokeratology: what complication can occur from decentered lens fitting?",
+    "back": "A decentered orthokeratology lens can create an irregular corneal reshaping pattern that induces glare, halos, and reduced uncorrected visual acuity from irregular astigmatism. This differs from the intended central corneal flattening effect meant to reduce myopia. Refitting with better centration or adjusting lens parameters can improve the treatment zone alignment."
+  },
+  {
+    "id": 87,
+    "domain": "contact_lenses",
+    "front": "Orthokeratology: what is the expected mechanism of myopia reduction?",
+    "back": "The rigid reverse geometry lens worn overnight reshapes the central epithelium, flattening the central cornea and steepening the mid-periphery through epithelial thinning centrally and thickening peripherally. This creates a myopic defocus signal in the peripheral retina thought to also help slow axial elongation in children. The effect is temporary and reverses over days if lens wear is stopped."
+  },
+  {
+    "id": 88,
+    "domain": "contact_lenses",
+    "front": "Contact lens compliance counseling: single most important habit to reduce infection risk?",
+    "back": "Never use tap water for rinsing, storing, or wetting lenses or cases, since tap water is a major source of Acanthamoeba and Pseudomonas exposure. Always use fresh solution rather than topping off old solution in the case. Hand washing and drying before lens handling is equally essential and should be reinforced at every visit."
+  },
+  {
+    "id": 89,
+    "domain": "contact_lenses",
+    "front": "Contact lens case hygiene: recommended replacement interval and cleaning method?",
+    "back": "Lens cases should be replaced every 1 to 3 months, rinsed with fresh solution rather than tap water after each use, and left to air dry face down between uses. Never top off old solution since this dilutes the disinfecting agent and reduces effectiveness. Case contamination is one of the most common sources of recurrent lens related infection."
+  },
+  {
+    "id": 90,
+    "domain": "contact_lenses",
+    "front": "Extended wear vs daily wear silicone hydrogel lenses: what oxygen parameter differentiates safe overnight use?",
+    "back": "Lenses approved for extended overnight wear generally require a Dk/t of approximately 87 or higher to meet the Holden-Mertz criterion for minimizing overnight corneal edema. Daily wear lenses can have lower Dk/t since they are removed before sleep. Even meeting this threshold does not eliminate the elevated infection risk associated with sleeping in lenses."
+  },
+  {
+    "id": 91,
+    "domain": "contact_lenses",
+    "front": "Signs of contact lens over-wear or hypoxia on slit lamp exam?",
+    "back": "Central and peripheral corneal edema seen as striae or folds in Descemet's membrane, epithelial microcysts, and limbal hyperemia are classic hypoxia signs. Endothelial polymegathism and pleomorphism can develop with long term chronic hypoxic stress. Reducing wearing time or switching to a higher oxygen transmissible material addresses these findings."
+  },
+  {
+    "id": 92,
+    "domain": "contact_lenses",
+    "front": "Tight lens syndrome: presentation and management?",
+    "back": "A tight fitting lens causes limited movement, conjunctival indentation, injection, and can compress the tear exchange leading to hypoxia and discomfort that worsens over the wearing day. Management is refitting with a looser or flatter base curve to restore adequate movement and tear exchange. Persistent tight fit increases risk of associated complications like CLARE and papillary changes."
+  },
+  {
+    "id": 93,
+    "domain": "contact_lenses",
+    "front": "Contact lens related peripheral ulcer (CLPU): how does it differ from a typical microbial ulcer?",
+    "back": "CLPU is usually a small, sterile, peripheral round infiltrate with an overlying epithelial defect, mild pain, and minimal anterior chamber reaction, thought to relate to bacterial toxin exposure rather than active invasive infection. It generally resolves once lens wear stops, unlike a true microbial ulcer which typically requires antibiotic treatment and can progress. Close follow up is still needed since clinical distinction from early infectious keratitis is not always definitive."
+  },
+  {
+    "id": 94,
+    "domain": "contact_lenses",
+    "front": "Recommended maximum replacement schedule adherence: why does exceeding it matter clinically?",
+    "back": "Wearing lenses beyond their designed replacement schedule increases protein and lipid deposit accumulation, which raises risk of GPC, reduced comfort, and increased susceptibility to infection from biofilm formation. Daily disposable lenses eliminate deposit accumulation and case contamination risk entirely since a fresh lens is used each day. Patient education on replacement schedule adherence should be reinforced at every contact lens follow up visit."
+  },
+  {
+    "id": 95,
+    "domain": "contact_lenses",
+    "front": "Red eye in a contact lens wearer: what is the single most important immediate instruction?",
+    "back": "Instruct the patient to remove the lens immediately and not reinsert it until evaluated, since continued wear over an active problem risks worsening any infectious or inflammatory process. Same day or next day evaluation is warranted for any lens wearer with pain, redness, or vision change. The patient should bring the lens and case for potential culture if infection is suspected."
+  },
+  {
+    "id": 96,
+    "domain": "contact_lenses",
+    "front": "Contact lens solution multipurpose vs hydrogen peroxide systems: main clinical tradeoff?",
+    "back": "Multipurpose solutions are more convenient with no neutralization step but carry higher risk of preservative sensitivity and biofilm related toxicity such as SICK syndrome. Hydrogen peroxide systems provide superior disinfection with lower preservative reaction risk but require a neutralization step and pose a corneal chemical burn risk if used undiluted. Solution choice should be individualized based on patient sensitivity history and compliance ability."
+  },
+  {
+    "id": 97,
+    "domain": "contact_lenses",
+    "front": "Scleral lens wear: what complication is unique to its fitting design and how does it present?",
+    "back": "Midday fogging from debris and fluid accumulating in the post-lens tear reservoir causes progressive blur over the wearing day that clears temporarily with lens removal and refilling with fresh solution. Corneal edema can also occur if the lens is fit too steep with excessive vault, limiting nutrient exchange. Adjusting the fitting relationship and reservoir solution composition typically improves both issues."
+  },
+  {
+    "id": 98,
+    "domain": "contact_lenses",
+    "front": "Contact lens wear and smoking: why is it specifically discussed in compliance counseling?",
+    "back": "Smoking is an independent risk factor that significantly increases the risk of contact lens related microbial keratitis, thought to relate to reduced tear film quality and altered ocular surface immunity. Patients who smoke and wear lenses should receive specific counseling on this compounded risk. Smoking cessation discussion is appropriate within contact lens risk counseling, not just general health advice."
+  },
+  {
+    "id": 99,
+    "domain": "contact_lenses",
+    "front": "General rule for contact lens follow up visit frequency in a stable adapted wearer?",
+    "back": "Stable, asymptomatic contact lens wearers are typically seen annually for a comprehensive contact lens evaluation including overrefraction, fit assessment, and ocular surface health check. New wearers or those with a recent complication need more frequent follow up until stability is confirmed. Any change in symptoms, redness, or vision should prompt an earlier visit regardless of the routine schedule."
+  },
+  {
+    "id": 100,
+    "domain": "glaucoma",
+    "front": "Major risk factors for primary open-angle glaucoma (POAG)?",
+    "back": "Elevated IOP, older age, family history, African ancestry, thinner central corneal thickness, and higher myopia. Diabetes and cardiovascular disease are weaker, less consistent risk factors."
+  },
+  {
+    "id": 101,
+    "domain": "glaucoma",
+    "front": "What defines a glaucoma suspect versus a confirmed glaucoma diagnosis?",
+    "back": "A glaucoma suspect has one or more risk indicators (elevated IOP, suspicious disc, or a borderline visual field) without confirmed structural and functional damage. Glaucoma requires reproducible optic nerve damage that correlates with a visual field defect."
+  },
+  {
+    "id": 102,
+    "domain": "glaucoma",
+    "front": "What is ocular hypertension?",
+    "back": "IOP consistently above 21 mmHg with a normal-appearing optic nerve, normal visual field, and open angles. These patients are monitored rather than automatically treated, based on their overall risk profile."
+  },
+  {
+    "id": 103,
+    "domain": "glaucoma",
+    "front": "Early POAG staging: what visual field and disc findings define it?",
+    "back": "Early glaucoma shows mild, focal visual field loss such as a paracentral defect or a nasal step, with a corresponding thinning of the neuroretinal rim, often superotemporal or inferotemporal. Mean deviation on standard automated perimetry is typically better than negative 6 dB."
+  },
+  {
+    "id": 104,
+    "domain": "glaucoma",
+    "front": "Moderate POAG staging criteria?",
+    "back": "Visual field mean deviation is roughly negative 6 to negative 12 dB, with defects that may involve one hemifield more extensively but do not yet threaten fixation. Cupping is more advanced with focal or diffuse rim thinning."
+  },
+  {
+    "id": 105,
+    "domain": "glaucoma",
+    "front": "Severe or advanced POAG staging criteria?",
+    "back": "Mean deviation worse than negative 12 dB, with dense defects that split or approach fixation, or that involve both hemifields. The cup-to-disc ratio is typically very large with minimal remaining neuroretinal rim."
+  },
+  {
+    "id": 106,
+    "domain": "glaucoma",
+    "front": "Classic presentation of acute angle-closure attack?",
+    "back": "Sudden severe eye pain, headache, nausea and vomiting, halos around lights, a mid-dilated fixed pupil, and a red eye with a hazy cornea. IOP is markedly elevated, often over 40 to 50 mmHg."
+  },
+  {
+    "id": 107,
+    "domain": "glaucoma",
+    "front": "Same-day management steps for acute angle-closure?",
+    "back": "Start topical beta blocker, alpha agonist, and a topical carbonic anhydrase inhibitor immediately, add oral or IV acetazolamide if IOP remains very high, and use pilocarpine once IOP drops enough for the sphincter to respond. Definitive treatment is laser peripheral iridotomy, done urgently once the cornea clears, with the fellow eye also treated prophylactically."
+  },
+  {
+    "id": 108,
+    "domain": "glaucoma",
+    "front": "Why avoid pilocarpine as a first-line agent in a very high pressure acute angle-closure attack?",
+    "back": "Extreme IOP causes iris sphincter ischemia so the pupil will not constrict in response to pilocarpine, and high-dose pilocarpine can worsen angle block through increased lens-iris apposition. Lower the pressure first with other agents, then add pilocarpine once responsive."
+  },
+  {
+    "id": 109,
+    "domain": "glaucoma",
+    "front": "Key clinical features of pigmentary glaucoma?",
+    "back": "Younger myopic patients with dense trabecular meshwork pigmentation, Krukenberg spindle on the corneal endothelium, and mid-peripheral iris transillumination defects from posterior bowing of the iris against zonules. IOP spikes often occur after exercise due to pigment dispersion."
+  },
+  {
+    "id": 110,
+    "domain": "glaucoma",
+    "front": "What causes pigment dispersion syndrome to progress to pigmentary glaucoma?",
+    "back": "Concave iris configuration causes reverse pupillary block, rubbing the posterior iris against lens zonules and releasing pigment into the anterior chamber. This pigment clogs the trabecular meshwork, raising outflow resistance and IOP over time."
+  },
+  {
+    "id": 111,
+    "domain": "glaucoma",
+    "front": "Classic exam findings in pseudoexfoliation syndrome?",
+    "back": "Flaky white or gray material on the anterior lens capsule in a target pattern (central disc, clear zone, peripheral granular band), on the pupillary margin, and in the angle on gonioscopy. Phacodonesis and zonular weakness may also be present, raising surgical risk."
+  },
+  {
+    "id": 112,
+    "domain": "glaucoma",
+    "front": "Why is pseudoexfoliation glaucoma often more aggressive than POAG?",
+    "back": "Exfoliative material and pigment clog the trabecular meshwork more severely, causing higher and more fluctuating IOP with faster optic nerve damage. It also frequently shows asymmetric involvement between the two eyes."
+  },
+  {
+    "id": 113,
+    "domain": "glaucoma",
+    "front": "Diagnostic criteria for normal-tension glaucoma (NTG)?",
+    "back": "Glaucomatous optic nerve damage and a matching visual field defect occurring with IOP that never measures above 21 mmHg on repeated diurnal testing. Open angles and no other secondary cause of optic neuropathy must be confirmed."
+  },
+  {
+    "id": 114,
+    "domain": "glaucoma",
+    "front": "What workup should be considered before labeling a patient with normal-tension glaucoma?",
+    "back": "Rule out other causes of optic neuropathy such as compressive lesions, prior ischemic events, or nonprogressive congenital disc anomalies, often with neuroimaging if the field defect or disc appearance is atypical. Also confirm true diurnal IOP is normal, since a single office reading can miss nocturnal spikes."
+  },
+  {
+    "id": 115,
+    "domain": "glaucoma",
+    "front": "Mechanism of steroid-induced glaucoma?",
+    "back": "Corticosteroids increase deposition of glycosaminoglycans and reduce phagocytic activity in the trabecular meshwork, raising outflow resistance and IOP. Response is dose and potency dependent, with topical ocular steroids posing the highest risk."
+  },
+  {
+    "id": 116,
+    "domain": "glaucoma",
+    "front": "Management of steroid-induced ocular hypertension?",
+    "back": "Taper or discontinue the steroid if possible, or switch to a lower-potency agent such as loteprednol or fluorometholone. If IOP remains elevated or the steroid cannot be stopped, treat medically like POAG until it can be safely discontinued."
+  },
+  {
+    "id": 117,
+    "domain": "glaucoma",
+    "front": "Shaffer angle grading system, grade 4?",
+    "back": "Grade 4 corresponds to an angle of 35 to 45 degrees, where the ciliary body band is easily visible on gonioscopy. This represents a wide open angle with essentially no risk of angle closure."
+  },
+  {
+    "id": 118,
+    "domain": "glaucoma",
+    "front": "Shaffer angle grading system, grade 0?",
+    "back": "Grade 0 means the angle is completely closed, with no angle structures visible and the iris touching the cornea at the angle recess. This indicates an occludable or already-closed angle requiring urgent attention."
+  },
+  {
+    "id": 119,
+    "domain": "glaucoma",
+    "front": "What does Shaffer grade 1 indicate clinically?",
+    "back": "Grade 1 is roughly 10 degrees, where only Schwalbe's line is visible and the angle is considered very narrow. These patients are at significant risk for angle closure and usually warrant prophylactic laser PI."
+  },
+  {
+    "id": 120,
+    "domain": "glaucoma",
+    "front": "How is the Van Herick technique performed?",
+    "back": "A slit beam is directed perpendicular to the peripheral cornea near the limbus, and the width of the peripheral anterior chamber depth is compared to the thickness of the corneal slit image. It is a fast screening estimate of angle depth done without a gonioscopy lens."
+  },
+  {
+    "id": 121,
+    "domain": "glaucoma",
+    "front": "Van Herick grade indicating a potentially occludable angle?",
+    "back": "A ratio of peripheral chamber depth to corneal thickness of one quarter or less (Van Herick grade 1) suggests a narrow angle at risk for closure. These patients should have formal gonioscopy to confirm before dilation."
+  },
+  {
+    "id": 122,
+    "domain": "glaucoma",
+    "front": "Indications for laser peripheral iridotomy (LPI)?",
+    "back": "LPI is indicated for an occludable angle on gonioscopy (iridotrabecular contact over 180 degrees or more), a prior acute angle-closure attack in either eye, or plateau iris configuration. It is also done prophylactically in the fellow eye after an acute attack in one eye."
+  },
+  {
+    "id": 123,
+    "domain": "glaucoma",
+    "front": "How does pupillary block cause angle closure?",
+    "back": "Increased resistance to aqueous flow between the iris and lens at the pupil causes pressure to build in the posterior chamber, bowing the peripheral iris forward into the angle. This mechanical obstruction of the trabecular meshwork raises IOP acutely."
+  },
+  {
+    "id": 124,
+    "domain": "glaucoma",
+    "front": "Signs on exam that distinguish glaucomatous cupping from a physiologic large cup?",
+    "back": "Glaucomatous cupping shows focal or diffuse neuroretinal rim thinning, notching (especially inferotemporal or superotemporal), disc hemorrhages, and nerve fiber layer defects. A physiologic large cup typically has a pink, intact rim of even width and no correlating field defect."
+  },
+  {
+    "id": 125,
+    "domain": "glaucoma",
+    "front": "What is the ISNT rule and when does it fail?",
+    "back": "In a normal disc the rim is thickest inferiorly, then superiorly, then nasally, then temporally. Violation of this pattern, especially focal thinning inferotemporally or superotemporally, raises suspicion for glaucomatous damage."
+  },
+  {
+    "id": 126,
+    "domain": "glaucoma",
+    "front": "First-line medical treatment class for most POAG patients?",
+    "back": "Prostaglandin analogs such as latanoprost are typically first-line due to once-daily dosing, strong IOP-lowering effect, and a favorable systemic side-effect profile. They increase uveoscleral outflow."
+  },
+  {
+    "id": 127,
+    "domain": "glaucoma",
+    "front": "Key side effects of prostaglandin analogs?",
+    "back": "Conjunctival hyperemia, iris and periocular skin hyperpigmentation, eyelash growth, and periorbital fat atrophy with chronic use. These are cosmetic but should be discussed with patients, especially with asymmetric use in one eye."
+  },
+  {
+    "id": 128,
+    "domain": "glaucoma",
+    "front": "Contraindication to topical beta blockers for glaucoma?",
+    "back": "Avoid in patients with asthma, COPD, bradycardia, or heart block, since beta blockers can cause bronchospasm and worsen cardiac conduction issues. Systemic absorption through the nasolacrimal system makes these effects clinically significant."
+  },
+  {
+    "id": 129,
+    "domain": "glaucoma",
+    "front": "How does angle-recession glaucoma develop after blunt trauma?",
+    "back": "Blunt force tears the ciliary body face between the longitudinal and circular muscle fibers, widening the angle recess on gonioscopy. Scarring and trabecular meshwork damage from the original injury can raise IOP months to years later, so lifelong monitoring is needed."
+  },
+  {
+    "id": 130,
+    "domain": "glaucoma",
+    "front": "What is plateau iris syndrome?",
+    "back": "An anteriorly positioned ciliary body pushes the peripheral iris forward, causing angle closure even after a patent iridotomy has relieved pupillary block. It is confirmed with ultrasound biomicroscopy and may require laser iridoplasty or long-term miotic therapy."
+  },
+  {
+    "id": 131,
+    "domain": "glaucoma",
+    "front": "Target IOP concept in glaucoma management?",
+    "back": "Target IOP is an individualized estimated pressure low enough to prevent further glaucomatous progression, based on baseline IOP, severity of existing damage, and other risk factors. It is reassessed and lowered further if progression continues despite treatment."
+  },
+  {
+    "id": 132,
+    "domain": "glaucoma",
+    "front": "When should a suspicious angle be referred for gonioscopy before pupil dilation?",
+    "back": "Any patient with a shallow anterior chamber on penlight or slit lamp exam, a positive Van Herick grade 1 or 2, or a history of eye pain and halos should have gonioscopy performed before dilating drops are instilled. This avoids precipitating an acute angle-closure attack."
+  },
+  {
+    "id": 133,
+    "domain": "glaucoma",
+    "front": "Role of central corneal thickness (CCT) in glaucoma risk assessment?",
+    "back": "Thinner CCT is an independent risk factor for progression from ocular hypertension to POAG, and it can also cause applanation tonometry to underestimate true IOP. CCT should be measured and factored into risk stratification and treatment decisions."
+  },
+  {
+    "id": 134,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Red flag symptoms for giant cell arteritis (GCA)?",
+    "back": "New headache, jaw claudication, scalp tenderness, unexplained fever or weight loss, and polymyalgia rheumatica symptoms in a patient typically over 50. Sudden painless vision loss with these features should be treated as GCA until proven otherwise."
+  },
+  {
+    "id": 135,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Urgent workup for suspected GCA?",
+    "back": "Order ESR and CRP immediately, since both together have high sensitivity, and arrange a temporal artery biopsy within one to two weeks. Do not wait for biopsy results before starting high-dose systemic corticosteroids if suspicion is high."
+  },
+  {
+    "id": 136,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Why start steroids before biopsy confirmation in suspected GCA?",
+    "back": "Vision loss from GCA can rapidly become bilateral and permanent, and steroids do not significantly alter biopsy results for about one to two weeks. The risk of delaying treatment far outweighs the risk of a slightly altered biopsy."
+  },
+  {
+    "id": 137,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Typical presentation of optic neuritis?",
+    "back": "Subacute unilateral vision loss over hours to days, pain with eye movement, dyschromatopsia out of proportion to visual acuity loss, and a relative afferent pupillary defect. The optic disc may look normal (retrobulbar) or swollen depending on the location of inflammation."
+  },
+  {
+    "id": 138,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Association between optic neuritis and multiple sclerosis?",
+    "back": "Optic neuritis is often the first presenting sign of MS, and the risk of developing MS after a single episode rises significantly with the presence of white matter lesions on brain MRI. MRI with contrast is the key study to assess this risk."
+  },
+  {
+    "id": 139,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "First-line imaging and treatment approach for typical optic neuritis?",
+    "back": "Order MRI of the brain and orbits with contrast to assess for demyelinating lesions and confirm the diagnosis. IV corticosteroids can speed visual recovery and may reduce short-term MS risk, but oral steroids alone are avoided since they can increase recurrence."
+  },
+  {
+    "id": 140,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "How does a pupil-involving CN III palsy differ in significance from a pupil-sparing one?",
+    "back": "A pupil-involving third nerve palsy with ptosis and an eye deviated down and out suggests compressive lesions such as a posterior communicating artery aneurysm, since parasympathetic fibers run peripherally and are vulnerable to compression. This requires emergent neuroimaging, typically CT angiography."
+  },
+  {
+    "id": 141,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Why is a pupil-sparing CN III palsy often considered lower risk?",
+    "back": "Microvascular ischemic causes such as diabetes or hypertension tend to affect the central fibers of the nerve first, sparing the peripherally located pupillary fibers. These cases are often observed with vascular risk factor management, though close follow-up is still needed to confirm the pupil truly stays spared."
+  },
+  {
+    "id": 142,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Classic exam findings of a CN VI (abducens) palsy?",
+    "back": "Esotropia that worsens in the field of action of the affected lateral rectus, with limited or absent abduction of the involved eye and horizontal diplopia worse at distance. It is the most common isolated ocular motor nerve palsy due to its long intracranial course."
+  },
+  {
+    "id": 143,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "When does an isolated CN VI palsy warrant neuroimaging?",
+    "back": "Imaging is indicated in children, in patients under about 50 without vascular risk factors, when other neurologic signs are present, or if there is no improvement within 3 months. Isolated microvascular palsies in older patients with risk factors are often observed initially."
+  },
+  {
+    "id": 144,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "What is papilledema and how does it differ from optic disc edema in general?",
+    "back": "Papilledema specifically refers to optic disc swelling caused by elevated intracranial pressure, and it is typically bilateral. Vision is often preserved early, though transient visual obscurations and enlarged blind spots can occur."
+  },
+  {
+    "id": 145,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Common causes of papilledema?",
+    "back": "Idiopathic intracranial hypertension, intracranial mass lesions, cerebral venous sinus thrombosis, and severe hypertension are common causes. Neuroimaging is mandatory before a lumbar puncture to exclude a mass lesion."
+  },
+  {
+    "id": 146,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "How do you differentiate arteritic AION from non-arteritic AION?",
+    "back": "Arteritic AION (from GCA) tends to cause more severe vision loss, pallid disc edema, and systemic symptoms like jaw claudication and headache, with elevated ESR and CRP. Non-arteritic AION typically occurs in patients with vascular risk factors, presents with less severe loss, and shows hyperemic disc edema without systemic inflammatory markers."
+  },
+  {
+    "id": 147,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Classic risk factor triad associated with non-arteritic AION?",
+    "back": "A small, crowded optic disc with little or no physiologic cup (disc at risk) combined with vascular risk factors such as hypertension, diabetes, and sleep apnea. Nocturnal hypotension is also a proposed contributing factor."
+  },
+  {
+    "id": 148,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Classic triad of Horner syndrome?",
+    "back": "Miosis, mild ptosis, and facial anhidrosis on the affected side, all caused by disruption of the oculosympathetic pathway. Anisocoria is greater in dim light since the affected pupil dilates poorly."
+  },
+  {
+    "id": 149,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Pharmacologic testing sequence used to confirm and localize Horner syndrome?",
+    "back": "Apraclonidine or cocaine drops are used to confirm the diagnosis by reversing the anisocoria in an affected eye. Hydroxyamphetamine can then help localize a first- or second-order (central or preganglionic) lesion versus a third-order (postganglionic) lesion based on whether the pupil dilates."
+  },
+  {
+    "id": 150,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "When does an acute Horner syndrome require urgent imaging workup?",
+    "back": "New onset Horner syndrome, especially with associated neck or arm pain, should prompt urgent imaging of the head, neck, and chest to rule out carotid artery dissection or a Pancoast tumor. Painful acute Horner syndrome is treated as a dissection until excluded."
+  },
+  {
+    "id": 151,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "What visual field defect does a homonymous hemianopia produce and what does it localize to?",
+    "back": "A homonymous hemianopia is a loss of the same side visual field in both eyes and localizes the lesion to the retrochiasmal visual pathway, from the optic tract through the occipital cortex. The side of the field loss is opposite the side of the brain lesion."
+  },
+  {
+    "id": 152,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "How does congruity of a homonymous hemianopia help localize the lesion?",
+    "back": "More posterior lesions closer to the occipital cortex produce highly congruous (near-identical) field defects in both eyes, while more anterior lesions near the optic tract produce incongruous defects. A macula-sparing hemianopia strongly suggests an occipital lobe lesion with collateral blood supply preserving central vision."
+  },
+  {
+    "id": 153,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "What defines a relative afferent pupillary defect (RAPD) and how is it tested?",
+    "back": "An RAPD is detected with the swinging flashlight test, where the affected eye's pupil appears to dilate paradoxically when light swings from the normal eye to the affected eye. It indicates asymmetric optic nerve or severe retinal disease, since the afferent visual signal is weaker on that side."
+  },
+  {
+    "id": 154,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Why does a dense cataract typically NOT cause an RAPD?",
+    "back": "Cataracts scatter and reduce light but do not create an asymmetric neural signal loss along the optic nerve, so the afferent pathway remains intact. An RAPD in the presence of a cataract should raise suspicion for a coexisting optic nerve or retinal problem."
+  },
+  {
+    "id": 155,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Key features distinguishing optic neuritis pain from GCA-related vision loss?",
+    "back": "Optic neuritis classically causes pain with eye movement in a younger patient, while GCA causes painless or headache-associated vision loss in an older patient with systemic symptoms. Age and associated systemic findings are the key differentiators."
+  },
+  {
+    "id": 156,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "What does bilateral disc edema with normal vision and no other neurologic signs suggest?",
+    "back": "This pattern is classic for papilledema from elevated intracranial pressure, most often idiopathic intracranial hypertension in an obese woman of childbearing age. MRI or MRV should be obtained before any lumbar puncture to measure opening pressure."
+  },
+  {
+    "id": 157,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "What is internuclear ophthalmoplegia (INO) and its classic cause?",
+    "back": "INO is impaired adduction of one eye with nystagmus of the abducting fellow eye on lateral gaze, caused by a lesion in the medial longitudinal fasciculus. In a young patient it suggests demyelinating disease like MS, while in an older patient it more often reflects a vascular brainstem lesion."
+  },
+  {
+    "id": 158,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "How do you differentiate a CN IV (trochlear) palsy clinically?",
+    "back": "Vertical diplopia that worsens on downgaze and on head tilt toward the affected side, with a compensatory head tilt away from the involved eye, is classic for superior oblique palsy. The Parks-Bielschowsky three-step test helps confirm the diagnosis."
+  },
+  {
+    "id": 159,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Presentation and significance of a pituitary adenoma affecting vision?",
+    "back": "Chiasmal compression classically produces a bitemporal hemianopia due to decussating nasal retinal fibers being affected first. Associated symptoms may include headache and endocrine abnormalities, warranting MRI of the sella and endocrine referral."
+  },
+  {
+    "id": 160,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Why is jaw claudication a specific symptom for GCA screening?",
+    "back": "Jaw claudication reflects ischemia of the muscles of mastication from involvement of branches of the external carotid artery, and it has one of the higher specificities among GCA symptoms. Its presence should strongly raise suspicion even without other classic features."
+  },
+  {
+    "id": 161,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "What visual field defect results from an optic tract lesion, and what associated pupil finding may occur?",
+    "back": "An optic tract lesion produces an incongruous homonymous hemianopia, and a contralateral RAPD can occur because more crossing fibers than uncrossed fibers are affected. This helps distinguish an optic tract lesion from a more posterior retrochiasmal lesion."
+  },
+  {
+    "id": 162,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Key difference between transient visual obscurations and amaurosis fugax?",
+    "back": "Transient visual obscurations from papilledema last seconds and are often triggered by postural changes, reflecting transient disc ischemia from elevated intracranial pressure. Amaurosis fugax lasts minutes and reflects transient retinal ischemia, usually from carotid or embolic disease."
+  },
+  {
+    "id": 163,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "What findings suggest a compressive rather than ischemic cause for an isolated CN III palsy?",
+    "back": "Pupil involvement, aberrant regeneration (eyelid or pupil movement with attempted horizontal or vertical gaze), and progression of symptoms all suggest a compressive lesion such as an aneurysm or tumor. Any of these findings mandates urgent neuroimaging."
+  },
+  {
+    "id": 164,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "What is the significance of an afferent pupillary defect in a patient with sudden monocular vision loss?",
+    "back": "A positive RAPD confirms the vision loss is due to significant unilateral optic nerve or severe retinal pathology rather than a purely refractive or media-based cause. It helps direct urgent workup toward causes like AION, optic neuritis, or central retinal artery occlusion."
+  },
+  {
+    "id": 165,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "First step in the evaluation of any new, isolated ocular motor cranial nerve palsy in an adult?",
+    "back": "Take a focused history for vascular risk factors and pain, check pupil involvement, and assess for other neurologic signs before deciding on urgent imaging versus observation. Vasculopathic risk factors and pupil sparing support observation, while pain, pupil involvement, or other deficits push toward emergent workup."
+  },
+  {
+    "id": 166,
+    "domain": "neuro_ophthalmic_disease",
+    "front": "Why should systemic corticosteroids be started urgently even before definitive confirmation in suspected arteritic vision loss?",
+    "back": "Untreated GCA carries a high risk of the second eye becoming involved within days, causing bilateral irreversible blindness. High-dose steroids reduce this risk substantially and should never be delayed while awaiting ESR, CRP, or biopsy results."
+  },
+  {
+    "id": 167,
+    "domain": "pediatrics",
+    "front": "What are the three main types of amblyopia?",
+    "back": "Strabismic amblyopia from misalignment causing cortical suppression, refractive amblyopia from anisometropia or high bilateral refractive error, and deprivation amblyopia from a physical obstruction to vision such as a cataract or ptosis. Deprivation amblyopia is the most severe and hardest to reverse."
+  },
+  {
+    "id": 168,
+    "domain": "pediatrics",
+    "front": "Typical patching regimen for moderate amblyopia?",
+    "back": "Two hours of daily patching of the sound eye is often as effective as six hours for moderate amblyopia, based on major clinical trial evidence. Patching should be paired with near visual activities to maximize benefit and compliance should be reinforced at each visit."
+  },
+  {
+    "id": 169,
+    "domain": "pediatrics",
+    "front": "Typical patching regimen for severe amblyopia?",
+    "back": "Six hours daily patching is commonly prescribed for severe amblyopia, roughly 20/100 or worse, though full-time patching may be used in select cases. Response is monitored every few weeks initially, with adjustments based on visual acuity improvement."
+  },
+  {
+    "id": 170,
+    "domain": "pediatrics",
+    "front": "How is atropine penalization used to treat amblyopia?",
+    "back": "Atropine 1 percent is given in the sound eye, usually once daily or a few times per week, to blur near vision and force use of the amblyopic eye. It is a good alternative for children who resist patching and has similar efficacy to patching for moderate amblyopia."
+  },
+  {
+    "id": 171,
+    "domain": "pediatrics",
+    "front": "Classic presentation of accommodative esotropia?",
+    "back": "Onset typically between ages 2 and 3 years, with intermittent then constant convergent strabismus that worsens with near fixation, often associated with moderate to high hyperopia. Full cycloplegic refraction and correction of the hyperopia often significantly reduces or eliminates the deviation."
+  },
+  {
+    "id": 172,
+    "domain": "pediatrics",
+    "front": "Difference between refractive and non-refractive (high AC/A) accommodative esotropia?",
+    "back": "Refractive accommodative esotropia is corrected by full hyperopic spectacle correction alone, while non-refractive accommodative esotropia has a high AC/A ratio causing esotropia specifically at near despite glasses. The non-refractive type often requires bifocals or additional treatment for the near deviation."
+  },
+  {
+    "id": 173,
+    "domain": "pediatrics",
+    "front": "How does intermittent exotropia typically present and progress in children?",
+    "back": "It often starts with intermittent outward drifting of one eye, especially with fatigue, illness, or distance viewing, and may increase in frequency and duration over time. Stereopsis is often preserved when the deviation is well controlled, but can decline as control worsens."
+  },
+  {
+    "id": 174,
+    "domain": "pediatrics",
+    "front": "Indications to consider surgical intervention for intermittent exotropia?",
+    "back": "Increasing frequency of manifest deviation, deteriorating control (more than half of waking hours manifest), reduced stereoacuity, or parental and patient concern about cosmetic appearance all support surgical referral. Surgery timing balances the risk of progression against overcorrection risk in a still-developing visual system."
+  },
+  {
+    "id": 175,
+    "domain": "pediatrics",
+    "front": "Typical presentation of congenital nasolacrimal duct obstruction (NLDO)?",
+    "back": "Chronic tearing and mucous discharge in one or both eyes starting in the first weeks of life, often worse in the morning, with a patent puncta and no significant conjunctival injection. The membranous obstruction is usually at the valve of Hasner at the distal end of the duct."
+  },
+  {
+    "id": 176,
+    "domain": "pediatrics",
+    "front": "Initial management approach for congenital NLDO?",
+    "back": "Conservative management with nasolacrimal massage (Crigler massage) and observation is first-line, since a large majority resolve spontaneously by 12 months of age. Topical antibiotics are used only if there is active mucopurulent discharge or conjunctivitis."
+  },
+  {
+    "id": 177,
+    "domain": "pediatrics",
+    "front": "When is probing indicated for congenital NLDO?",
+    "back": "Probing is generally considered if obstruction persists beyond 12 months of age, or sooner if there are recurrent infections such as dacryocystitis. Success rates for simple probing are highest when performed before age 12 to 18 months."
+  },
+  {
+    "id": 178,
+    "domain": "pediatrics",
+    "front": "Key features of pediatric allergic conjunctivitis?",
+    "back": "Bilateral itching, watery to mucoid discharge, conjunctival injection, and often a personal or family history of atopy such as eczema, asthma, or allergic rhinitis. Papillary reaction on the tarsal conjunctiva is common, and symptoms often show seasonal variation."
+  },
+  {
+    "id": 179,
+    "domain": "pediatrics",
+    "front": "First-line treatment for pediatric allergic conjunctivitis?",
+    "back": "Cool compresses and preservative-free artificial tears for mild cases, escalating to a topical dual-acting antihistamine and mast cell stabilizer for more persistent symptoms. Avoiding known allergens and treating any underlying allergic rhinitis also helps control ocular symptoms."
+  },
+  {
+    "id": 180,
+    "domain": "pediatrics",
+    "front": "Why is vernal keratoconjunctivitis different from typical seasonal allergic conjunctivitis?",
+    "back": "Vernal keratoconjunctivitis is a more severe, chronic condition seen in young males, often with giant papillae on the upper tarsal conjunctiva, limbal Horner-Trantas dots, and shield ulcers that can threaten vision. It typically requires more aggressive treatment including topical steroids under close monitoring."
+  },
+  {
+    "id": 181,
+    "domain": "pediatrics",
+    "front": "Why is congenital ptosis a significant amblyopia risk?",
+    "back": "Severe ptosis that occludes the visual axis can cause deprivation amblyopia, and ptosis that induces astigmatism from lid pressure on the cornea can cause refractive amblyopia. Both mechanisms make early monitoring and, if needed, surgical correction important during the critical period of visual development."
+  },
+  {
+    "id": 182,
+    "domain": "pediatrics",
+    "front": "What exam findings suggest ptosis is causing a significant amblyopia risk requiring urgent referral?",
+    "back": "Ptosis covering the visual axis or the pupil, a chin-up head posture to see under the lid, or significant induced astigmatism on refraction all indicate high amblyopia risk. These findings warrant prompt referral for surgical evaluation rather than watchful waiting."
+  },
+  {
+    "id": 183,
+    "domain": "pediatrics",
+    "front": "What is leukocoria and why is it an emergency finding?",
+    "back": "Leukocoria is an abnormal white pupillary reflex instead of the normal red reflex, and it can indicate retinoblastoma, the most common intraocular malignancy of childhood. Any leukocoria requires urgent dilated exam and referral to rule out a vision- and life-threatening cause."
+  },
+  {
+    "id": 184,
+    "domain": "pediatrics",
+    "front": "What other conditions besides retinoblastoma can cause leukocoria?",
+    "back": "Congenital cataract, persistent fetal vasculature, Coats disease, retinopathy of prematurity, and toxocariasis can all cause a white pupillary reflex. Because retinoblastoma is the most dangerous cause, it must always be excluded first regardless of how likely another cause seems."
+  },
+  {
+    "id": 185,
+    "domain": "pediatrics",
+    "front": "Why does retinoblastoma require urgent same-day or next-day referral?",
+    "back": "Retinoblastoma can be rapidly growing and, if untreated, is life-threatening due to metastatic spread, though survival is excellent with early treatment. Delay in diagnosis significantly worsens both ocular and systemic prognosis, so any suspicious finding bypasses routine scheduling."
+  },
+  {
+    "id": 186,
+    "domain": "pediatrics",
+    "front": "What is a key technique difference in performing cycloplegic refraction on children versus adults?",
+    "back": "Cyclopentolate 1 percent is commonly used since it acts faster than atropine and provides adequate cycloplegia for a single office visit, though atropine may be used for highly esotropic or darkly pigmented irides that respond poorly to cyclopentolate. Retinoscopy is typically relied upon more heavily than subjective refraction due to limited verbal feedback from young children."
+  },
+  {
+    "id": 187,
+    "domain": "pediatrics",
+    "front": "Why might atropine be preferred over cyclopentolate for cycloplegic refraction in some children?",
+    "back": "Atropine provides deeper and more complete cycloplegia, which is important in children with significant accommodative esotropia or dark irides where residual accommodation can mask the full amount of hyperopia. It requires several days of at-home dosing before the office visit since onset is slower than cyclopentolate."
+  },
+  {
+    "id": 188,
+    "domain": "pediatrics",
+    "front": "What is fixation preference testing and when is it used?",
+    "back": "Fixation preference testing assesses which eye a preverbal child prefers to use by alternately occluding each eye and observing resistance to occlusion or spontaneous refixation. Strong, unshakeable preference for one eye suggests significant amblyopia or reduced vision in the non-preferred eye."
+  },
+  {
+    "id": 189,
+    "domain": "pediatrics",
+    "front": "How is the induced tropia test used to assess amblyopia risk in a young child?",
+    "back": "A small vertical prism is placed before one eye to induce a vertical strabismus, and the examiner observes whether the child can alternate fixation between eyes. Inability or strong reluctance to fixate with one eye suggests amblyopia in that eye."
+  },
+  {
+    "id": 190,
+    "domain": "pediatrics",
+    "front": "What visual acuity testing methods are appropriate for preverbal infants and toddlers?",
+    "back": "Fixation preference testing, Teller acuity cards using preferential looking, and optokinetic nystagmus responses are used for infants who cannot verbally respond. As children get older, matching tests like Allen figures or LEA symbols become feasible before full letter acuity testing."
+  },
+  {
+    "id": 191,
+    "domain": "pediatrics",
+    "front": "What visual acuity is considered normal for a healthy full-term newborn versus a 3-year-old?",
+    "back": "Newborns typically have visual acuity around 20/400 to 20/600 due to immature foveal development, improving rapidly over the first year. By around age 3, acuity often approaches 20/30 to 20/40, reaching adult levels of 20/20 by roughly age 5 to 7."
+  },
+  {
+    "id": 192,
+    "domain": "pediatrics",
+    "front": "Why is early detection critical during the amblyogenic sensitive period?",
+    "back": "The visual system remains highly plastic and responsive to treatment mainly through early childhood, with the sensitive period generally considered to extend through around age 7 to 9. Treatment initiated after this window is far less effective at reversing vision loss."
+  },
+  {
+    "id": 193,
+    "domain": "pediatrics",
+    "front": "Classic red flags on history or exam in a child suggesting need for urgent retinoblastoma workup beyond leukocoria?",
+    "back": "New-onset strabismus in an infant, especially with a poor or asymmetric red reflex, or a family history of retinoblastoma should heighten suspicion. A dilated exam with indirect ophthalmoscopy and possibly imaging is warranted promptly."
+  },
+  {
+    "id": 194,
+    "domain": "pediatrics",
+    "front": "How should you counsel parents on realistic expectations during amblyopia treatment?",
+    "back": "Explain that treatment can take weeks to months and requires consistent daily compliance, with regular follow-up visits to check for improvement and monitor the sound eye for occlusion amblyopia. Emphasize that earlier treatment gives the best chance of full visual recovery."
+  },
+  {
+    "id": 195,
+    "domain": "pediatrics",
+    "front": "What is occlusion amblyopia and why must patched children be monitored closely?",
+    "back": "Occlusion amblyopia is iatrogenic vision reduction in the previously normal eye caused by excessive patching. Regular follow-up visits check acuity in both eyes so patching hours can be adjusted before the sound eye is harmed."
+  },
+  {
+    "id": 196,
+    "domain": "pediatrics",
+    "front": "What refractive criteria commonly trigger treatment for anisometropic amblyopia risk in children?",
+    "back": "A difference of about 1.00 diopter or more of hyperopia, 3.00 diopters or more of myopia, or 1.50 diopters or more of astigmatism between the two eyes raises amblyopia risk significantly. Glasses correction is usually the first step, sometimes enough to resolve mild amblyopia on its own."
+  },
+  {
+    "id": 197,
+    "domain": "pediatrics",
+    "front": "How does congenital cataract management priority differ from an adult cataract?",
+    "back": "A visually significant congenital cataract, especially unilateral, requires prompt surgery, often within the first weeks of life, to prevent irreversible deprivation amblyopia during the critical period. Adult cataract surgery timing is far more flexible since the visual system is already mature."
+  },
+  {
+    "id": 198,
+    "domain": "pediatrics",
+    "front": "What clinical clue helps differentiate pseudostrabismus from true strabismus in an infant?",
+    "back": "Pseudostrabismus, often from a broad flat nasal bridge or prominent epicanthal folds, shows symmetric corneal light reflexes despite an apparent eye turn. True strabismus shows an asymmetric corneal light reflex (Hirschberg test) confirming an actual ocular misalignment."
+  },
+  {
+    "id": 199,
+    "domain": "pediatrics",
+    "front": "Why is prompt correction of significant bilateral refractive error important even without strabismus?",
+    "back": "Uncorrected high bilateral refractive error can cause bilateral ametropic amblyopia since neither eye receives a clear retinal image during the critical developmental period. Early spectacle correction allows normal visual development to proceed in both eyes."
+  },
+  {
+    "id": 200,
+    "domain": "posterior_segment_disease",
+    "front": "Acute PVD symptoms",
+    "back": "Sudden flashes of light and new floaters, often described as a cobweb or ring shaped floater (Weiss ring). Vision is usually unaffected unless there is an associated hemorrhage. Any acute PVD needs a dilated exam with scleral depression to rule out a retinal tear."
+  },
+  {
+    "id": 201,
+    "domain": "posterior_segment_disease",
+    "front": "When does PVD become a same day emergency?",
+    "back": "When new flashes and floaters are accompanied by a curtain or shadow in the peripheral vision, a shower of new floaters, or vision loss. These findings suggest a retinal tear or detachment and need same day dilated fundus exam with scleral depression."
+  },
+  {
+    "id": 202,
+    "domain": "posterior_segment_disease",
+    "front": "Classic symptom triad of retinal tear",
+    "back": "Photopsia (flashes), new floaters, and sometimes a small area of visual field loss corresponding to the tear location. Tears are most common in the superotemporal periphery and are found by careful peripheral exam with scleral depression."
+  },
+  {
+    "id": 203,
+    "domain": "posterior_segment_disease",
+    "front": "Rhegmatogenous retinal detachment hallmark symptom",
+    "back": "A dense curtain or shadow that starts peripherally and progresses toward central vision, corresponding to the area of detached retina. Central vision drops sharply once the macula detaches. This is a same day surgical referral."
+  },
+  {
+    "id": 204,
+    "domain": "posterior_segment_disease",
+    "front": "Macula on vs macula off RRD, why does it matter?",
+    "back": "Macula on detachments still have good central vision and are true same day emergencies because surgery within 24 hours preserves the best visual outcome. Macula off detachments have already lost central vision, so timing is a little less urgent but repair should still happen within days, not weeks."
+  },
+  {
+    "id": 205,
+    "domain": "posterior_segment_disease",
+    "front": "Three findings that confirm a retinal break on exam",
+    "back": "A visible full thickness retinal defect with the underlying choroid showing through, an operculum floating over the break from a tear that pulled a piece of retina free, and pigmented cells in the vitreous (tobacco dust or Shafer sign) indicating a break is present somewhere even if not yet located."
+  },
+  {
+    "id": 206,
+    "domain": "posterior_segment_disease",
+    "front": "Shafer sign",
+    "back": "Pigmented cells (tobacco dust) seen in the anterior vitreous on slit lamp exam. This is a strong indicator of a retinal break and mandates a thorough dilated peripheral exam with scleral depression even if no tear is initially seen."
+  },
+  {
+    "id": 207,
+    "domain": "posterior_segment_disease",
+    "front": "Dry AMD key features",
+    "back": "Drusen (yellow deposits under the retina) and retinal pigment epithelium changes, with slow gradual central vision loss over years. No leakage or fluid is present on OCT. Management is AREDS2 vitamins for intermediate or advanced disease and monitoring with an Amsler grid."
+  },
+  {
+    "id": 208,
+    "domain": "posterior_segment_disease",
+    "front": "Wet AMD key features",
+    "back": "Choroidal neovascularization causing sudden central vision distortion or loss, subretinal or intraretinal fluid on OCT, and possible subretinal hemorrhage. Onset is rapid, over days to weeks, unlike the slow course of dry AMD. Needs urgent referral for anti-VEGF injection."
+  },
+  {
+    "id": 209,
+    "domain": "posterior_segment_disease",
+    "front": "How does a patient describe wet AMD symptoms?",
+    "back": "New or worsening metamorphopsia, meaning straight lines look wavy or bent, along with a new central blur or blind spot. A positive Amsler grid change in a known AMD patient is an urgent referral, ideally within days."
+  },
+  {
+    "id": 210,
+    "domain": "posterior_segment_disease",
+    "front": "AREDS2 formula components",
+    "back": "Vitamin C, vitamin E, lutein, zeaxanthin, zinc, and copper. Beta carotene was removed from the original AREDS formula because of increased lung cancer risk in smokers, and lutein/zeaxanthin were added instead."
+  },
+  {
+    "id": 211,
+    "domain": "posterior_segment_disease",
+    "front": "Who should take AREDS2 vitamins?",
+    "back": "Patients with intermediate AMD (multiple medium drusen or one large drusen) or advanced AMD in one eye. Patients with only early AMD (a few small drusen) do not benefit enough to warrant the supplement, and normal healthy eyes should not take it either."
+  },
+  {
+    "id": 212,
+    "domain": "posterior_segment_disease",
+    "front": "Mild NPDR clinical finding",
+    "back": "Microaneurysms only, with no other diabetic retinopathy findings. Follow up dilated exam annually and reinforce glycemic control counseling with the patient's primary care or endocrinology team."
+  },
+  {
+    "id": 213,
+    "domain": "posterior_segment_disease",
+    "front": "Moderate NPDR clinical findings",
+    "back": "Microaneurysms plus additional findings such as dot and blot hemorrhages, hard exudates, or cotton wool spots, but not yet meeting severe criteria. Follow up every 6 to 12 months since progression risk is rising."
+  },
+  {
+    "id": 214,
+    "domain": "posterior_segment_disease",
+    "front": "Severe NPDR, the 4-2-1 rule",
+    "back": "Severe NPDR is diagnosed when any ONE of the following is present: diffuse hemorrhages/microaneurysms in all 4 quadrants, venous beading in 2 or more quadrants, or intraretinal microvascular abnormalities (IRMA) in at least 1 quadrant. Refer to retina within 1 to 3 months because roughly half progress to PDR within a year."
+  },
+  {
+    "id": 215,
+    "domain": "posterior_segment_disease",
+    "front": "Proliferative diabetic retinopathy (PDR) hallmark",
+    "back": "Neovascularization of the disc or elsewhere on the retina, sometimes with vitreous hemorrhage or tractional retinal detachment. This is a same week, often same day, referral to retina for possible panretinal photocoagulation or anti-VEGF injection."
+  },
+  {
+    "id": 216,
+    "domain": "posterior_segment_disease",
+    "front": "Diabetic macular edema, when to refer",
+    "back": "Any retinal thickening or hard exudates within one disc diameter of the fovea, confirmed with OCT showing intraretinal or subretinal fluid. Refer to retina for anti-VEGF or focal laser regardless of the NPDR/PDR stage, since this threatens central vision directly."
+  },
+  {
+    "id": 217,
+    "domain": "posterior_segment_disease",
+    "front": "First sign of diabetic retinopathy on exam",
+    "back": "Microaneurysms, seen as tiny round red dots, usually in the posterior pole. They represent the earliest visible sign of retinal capillary damage from chronic hyperglycemia."
+  },
+  {
+    "id": 218,
+    "domain": "posterior_segment_disease",
+    "front": "CRVO clinical picture",
+    "back": "Sudden painless vision loss with diffuse retinal hemorrhages in all four quadrants (blood and thunder fundus), disc edema, and dilated tortuous veins. Vision loss is variable, from mild to severe depending on ischemia and macular edema."
+  },
+  {
+    "id": 219,
+    "domain": "posterior_segment_disease",
+    "front": "CRAO clinical picture",
+    "back": "Sudden painless profound vision loss, cherry red spot at the fovea, diffuse retinal whitening (pale edematous retina), and often boxcarring of blood in the retinal vessels. This is caused by embolic or thrombotic occlusion of the central retinal artery."
+  },
+  {
+    "id": 220,
+    "domain": "posterior_segment_disease",
+    "front": "CRAO vs CRVO, how to tell them apart quickly",
+    "back": "CRAO shows a pale white retina with a cherry red spot and much worse, more sudden vision loss since it is an arterial event. CRVO shows diffuse hemorrhages throughout the retina with a blood and thunder appearance since it is a venous congestion event. Both are painless."
+  },
+  {
+    "id": 221,
+    "domain": "posterior_segment_disease",
+    "front": "CRAO management, why is it a medical emergency?",
+    "back": "CRAO is considered an acute stroke equivalent because it shares the same embolic and atherosclerotic risk factors as cerebral stroke. Send the patient to the emergency department immediately for stroke workup, including carotid imaging, cardiac evaluation, and possible thrombolysis if within the treatment window."
+  },
+  {
+    "id": 222,
+    "domain": "posterior_segment_disease",
+    "front": "CRAO stroke workup components",
+    "back": "Carotid duplex ultrasound to look for carotid stenosis, echocardiogram to look for a cardiac embolic source, and basic labs including ESR/CRP to rule out giant cell arteritis in patients over 50. Blood pressure, glucose, and lipid panel should also be checked."
+  },
+  {
+    "id": 223,
+    "domain": "posterior_segment_disease",
+    "front": "Why check ESR and CRP in CRAO?",
+    "back": "To rule out giant cell arteritis, which can cause arterial occlusion through inflammatory vasculitis rather than embolism, especially in patients over 50 with associated symptoms like jaw claudication, scalp tenderness, or headache. Missing GCA risks the fellow eye and life threatening systemic complications."
+  },
+  {
+    "id": 224,
+    "domain": "posterior_segment_disease",
+    "front": "CRVO, ischemic vs non-ischemic, why does it matter?",
+    "back": "Ischemic CRVO has extensive capillary nonperfusion, worse vision, more hemorrhages, and higher risk of neovascular glaucoma requiring close monitoring for neovascularization. Non-ischemic CRVO has better vision and lower risk, though some cases convert to ischemic over time."
+  },
+  {
+    "id": 225,
+    "domain": "posterior_segment_disease",
+    "front": "Retinal vein occlusion referral timing",
+    "back": "Refer to retina within days to a couple weeks depending on severity, sooner if macular edema or neovascularization is suspected. Also coordinate with primary care to evaluate for hypertension, diabetes, and hyperlipidemia as underlying risk factors."
+  },
+  {
+    "id": 226,
+    "domain": "posterior_segment_disease",
+    "front": "Epiretinal membrane symptoms",
+    "back": "Mild to moderate blurred or distorted central vision, with straight lines appearing wavy (metamorphopsia), usually milder than wet AMD distortion. Some patients are asymptomatic and it is found incidentally on exam."
+  },
+  {
+    "id": 227,
+    "domain": "posterior_segment_disease",
+    "front": "Epiretinal membrane exam findings",
+    "back": "A glistening cellophane-like sheen on the retinal surface, sometimes with visible wrinkling or striae, and possible retinal vessel distortion (tortuosity) if the membrane is contracting significantly. OCT confirms the membrane and any underlying retinal thickening."
+  },
+  {
+    "id": 228,
+    "domain": "posterior_segment_disease",
+    "front": "Epiretinal membrane management",
+    "back": "Mild cases are observed with periodic monitoring since many remain stable for years. Surgical referral for vitrectomy with membrane peel is indicated when vision drops significantly or distortion becomes visually disabling for the patient."
+  },
+  {
+    "id": 229,
+    "domain": "posterior_segment_disease",
+    "front": "Lattice degeneration significance",
+    "back": "An area of peripheral retinal thinning with overlying vitreous liquefaction and firm vitreoretinal adhesion at its edges, which increases risk of retinal tear formation. It does not require treatment by itself, but should be documented and monitored, especially with new PVD symptoms."
+  },
+  {
+    "id": 230,
+    "domain": "posterior_segment_disease",
+    "front": "Posterior vitreous detachment vs retinal detachment field defect location",
+    "back": "PVD alone does not cause a true visual field defect, only floaters and flashes. A retinal detachment causes a field defect corresponding to the area of detached retina, which is opposite the direction the patient describes (inferior detachment causes a superior field defect)."
+  },
+  {
+    "id": 231,
+    "domain": "posterior_segment_disease",
+    "front": "Vitreous hemorrhage, common causes",
+    "back": "Proliferative diabetic retinopathy with bleeding neovascular vessels, a retinal tear tearing a vessel, or PVD tugging on a peripheral vessel. Presents as sudden floaters, haze, or vision loss, and needs dilated exam plus B-scan ultrasound if the view is too hazy to see the retina directly."
+  },
+  {
+    "id": 232,
+    "domain": "posterior_segment_disease",
+    "front": "B-scan ultrasound use in posterior segment disease",
+    "back": "Used when a dense vitreous hemorrhage or cataract prevents a direct view of the retina, to look for an underlying retinal detachment, tumor, or foreign body. It gives a cross-sectional image of the eye even without a clear optical view."
+  },
+  {
+    "id": 233,
+    "domain": "posterior_segment_disease",
+    "front": "Amsler grid, what is it screening for?",
+    "back": "Central and paracentral distortion or scotoma from macular disease, most importantly conversion of dry AMD to wet AMD. Patients with intermediate or advanced dry AMD should check it regularly at home and report any new wavy lines or missing areas immediately."
+  },
+  {
+    "id": 234,
+    "domain": "refraction",
+    "front": "First line options for myopia progression control in children",
+    "back": "Low dose atropine (typically 0.01 to 0.05 percent), orthokeratology, and multifocal or dual focus soft contact lenses are the main evidence based options. Increased outdoor time is also supported as a preventive measure alongside any of these treatments."
+  },
+  {
+    "id": 235,
+    "domain": "refraction",
+    "front": "Why treat progressive myopia in children at all?",
+    "back": "Higher myopia increases lifetime risk of retinal detachment, myopic macular degeneration, glaucoma, and cataract, so slowing axial elongation reduces long term ocular disease risk, not just the need for stronger glasses."
+  },
+  {
+    "id": 236,
+    "domain": "refraction",
+    "front": "Full plus prescribing rule for hyperopia in children",
+    "back": "Do not automatically prescribe the full cycloplegic hyperopic finding in young children unless it is causing symptoms like esotropia, asthenopia, or amblyopia. Small to moderate amounts are often left uncorrected since accommodation compensates and full correction can weaken the accommodative system's development."
+  },
+  {
+    "id": 237,
+    "domain": "refraction",
+    "front": "Asthenopia definition and common cause",
+    "back": "Asthenopia is eye strain, typically presenting as headaches, tired eyes, or blur with prolonged near work. Uncorrected hyperopia and accommodative or convergence insufficiency are the most common refractive causes in otherwise healthy eyes."
+  },
+  {
+    "id": 238,
+    "domain": "refraction",
+    "front": "With the rule vs against the rule astigmatism",
+    "back": "With the rule astigmatism has the steepest corneal meridian near 90 degrees (vertical), common in younger patients. Against the rule has the steepest meridian near 180 degrees (horizontal), and becomes more common with age as the cornea flattens vertically over time."
+  },
+  {
+    "id": 239,
+    "domain": "refraction",
+    "front": "Oblique astigmatism definition",
+    "back": "Astigmatism where the steepest corneal meridian falls between 20 and 70 degrees or 110 and 160 degrees, rather than near the horizontal or vertical axes. Patients may report more distortion or difficulty adapting to correction compared to with or against the rule astigmatism."
+  },
+  {
+    "id": 240,
+    "domain": "refraction",
+    "front": "Regular vs irregular astigmatism",
+    "back": "Regular astigmatism has two principal meridians 90 degrees apart and is correctable with spectacle cylinder power. Irregular astigmatism has principal meridians that are not perpendicular to each other, often from corneal scarring or keratoconus, and needs rigid contact lenses or specialty lenses for full correction."
+  },
+  {
+    "id": 241,
+    "domain": "refraction",
+    "front": "Typical age of presbyopia onset",
+    "back": "Symptoms usually begin around age 40 to 45, when accommodative amplitude drops below what is needed for comfortable near work at a normal reading distance. It progresses gradually until amplitude plateaus in the mid 60s."
+  },
+  {
+    "id": 242,
+    "domain": "refraction",
+    "front": "How to estimate starting add power for a new presbyope",
+    "back": "Base it on the patient's age and measured accommodative amplitude, typically starting around plus 1.00 at age 40 to 45 and increasing toward plus 2.50 by the mid 60s. Fine tune with the patient's working distance and near visual demands rather than age alone."
+  },
+  {
+    "id": 243,
+    "domain": "refraction",
+    "front": "Anisometropia definition and amblyopia risk",
+    "back": "Anisometropia is a significant difference in refractive error between the two eyes, generally more than 1.00 to 1.50 diopters. In children this creates a strong risk of anisometropic amblyopia because the brain suppresses the blurrier eye's image."
+  },
+  {
+    "id": 244,
+    "domain": "refraction",
+    "front": "Aniseikonia and why it limits spectacle correction of anisometropia",
+    "back": "Aniseikonia is a difference in perceived image size between the two eyes, which becomes significant with high anisometropia corrected in spectacles because lens power itself changes image magnification. This can cause diplopia or discomfort, making contact lenses a better option since they sit closer to the eye's nodal point and induce less magnification difference."
+  },
+  {
+    "id": 245,
+    "domain": "refraction",
+    "front": "Preferred correction method for high anisometropia",
+    "back": "Contact lenses are generally preferred over spectacles because they minimize aniseikonia by reducing the vertex distance effect on magnification. In children with anisometropic amblyopia, correction should be paired with patching or other amblyopia therapy as needed."
+  },
+  {
+    "id": 246,
+    "domain": "refraction",
+    "front": "Key signs of keratoconus on exam",
+    "back": "Irregular astigmatism with scissoring reflex on retinoscopy, Munson sign (V-shaped lower lid bulge on downgaze), Fleischer ring, Vogt striae, and progressively steepening or asymmetric keratometry readings. Corneal topography shows an inferior or central steepening pattern."
+  },
+  {
+    "id": 247,
+    "domain": "refraction",
+    "front": "Corneal topography findings suggestive of keratoconus",
+    "back": "Asymmetric bowtie pattern, inferior steepening, high anterior and posterior elevation values, and increasing corneal irregularity or thinning on serial exams. Posterior elevation maps are especially useful for catching early or subclinical keratoconus before it is visible on the anterior surface alone."
+  },
+  {
+    "id": 248,
+    "domain": "refraction",
+    "front": "When to refer a keratoconus patient for corneal cross-linking",
+    "back": "Refer promptly when topography or serial exams show documented progression, meaning a measurable increase in steepening, cylinder, or thinning over time, since cross-linking is meant to halt progression rather than reverse existing damage. Younger patients tend to progress faster and should be monitored more closely."
+  },
+  {
+    "id": 249,
+    "domain": "refraction",
+    "front": "Contact lens options for keratoconus vision correction",
+    "back": "Rigid gas permeable lenses are the traditional first choice because they mask irregular astigmatism with a smooth optical surface. Scleral lenses are increasingly preferred for more advanced or irregular corneas since they vault over the entire cornea and provide more consistent comfort and stability."
+  },
+  {
+    "id": 250,
+    "domain": "refraction",
+    "front": "Munson sign",
+    "back": "A V-shaped bulge or indentation of the lower eyelid margin visible when a keratoconus patient looks down, caused by the cone shaped cornea pushing against the lid. It is a sign of more advanced disease and is not present in early keratoconus."
+  },
+  {
+    "id": 251,
+    "domain": "refraction",
+    "front": "Post-LASIK residual refractive error, common causes",
+    "back": "Under or over correction from the original ablation, regression of effect over time, or induced astigmatism from irregular healing. Dry eye after LASIK can also cause fluctuating or inaccurate refraction results in the early postoperative period."
+  },
+  {
+    "id": 252,
+    "domain": "refraction",
+    "front": "Managing residual refractive error after LASIK",
+    "back": "Mild residual error is often managed with spectacles or contact lenses once refraction is stable. If the error is significant and stable over time, an enhancement procedure can be considered, but only after confirming adequate remaining corneal thickness and ruling out ectasia."
+  },
+  {
+    "id": 253,
+    "domain": "refraction",
+    "front": "Post-LASIK contact lens fitting caution",
+    "back": "The altered corneal curvature from LASIK changes the normal corneal shape, so standard soft lens base curves may not fit as expected. Rigid or specialty lenses may be needed if there is irregular astigmatism, and any fitting should confirm adequate tear exchange since post-LASIK dry eye is common."
+  },
+  {
+    "id": 254,
+    "domain": "refraction",
+    "front": "Cataract-induced myopic shift, mechanism",
+    "back": "A developing nuclear sclerotic cataract increases the lens's refractive index and effective power, shifting the eye's overall refraction toward more myopia (a myopic shift). Patients sometimes report that their reading vision temporarily improves without glasses, known as second sight."
+  },
+  {
+    "id": 255,
+    "domain": "refraction",
+    "front": "Second sight of the elderly",
+    "back": "A phenomenon where a presbyopic patient regains the ability to read without glasses because a nuclear cataract's myopic shift compensates for their existing presbyopic near correction need. It is a transient effect that reverses once the cataract progresses further and distance vision worsens."
+  },
+  {
+    "id": 256,
+    "domain": "refraction",
+    "front": "Manifest refraction definition",
+    "back": "Refraction performed with the patient's own accommodation active, meaning no cycloplegic drops are used. It reflects what the patient actually uses day to day but can be affected by accommodative fluctuation, especially in young hyperopes."
+  },
+  {
+    "id": 257,
+    "domain": "refraction",
+    "front": "Cycloplegic refraction definition and purpose",
+    "back": "Refraction performed after instilling cycloplegic drops (such as cyclopentolate) to temporarily paralyze accommodation, revealing the eye's true refractive error without any accommodative masking. It is especially important in children and in suspected latent hyperopia or accommodative esotropia."
+  },
+  {
+    "id": 258,
+    "domain": "refraction",
+    "front": "When manifest refraction shows more myopia than cycloplegic refraction",
+    "back": "This pattern reflects accommodative spasm or excess accommodative tone pulling the manifest result toward more minus power. The cycloplegic result is the more accurate representation of the eye's true refractive state in this situation."
+  },
+  {
+    "id": 259,
+    "domain": "refraction",
+    "front": "Latent hyperopia",
+    "back": "The portion of a patient's total hyperopia that is masked by active accommodation during manifest refraction and only becomes visible once cycloplegia is used. This is common in young hyperopes and is why cycloplegic refraction is essential in pediatric exams."
+  },
+  {
+    "id": 260,
+    "domain": "refraction",
+    "front": "Accommodative esotropia and refraction",
+    "back": "Uncorrected moderate to high hyperopia drives excess accommodative convergence, causing an inward eye turn when focusing at near or distance. Full cycloplegic hyperopic correction in glasses is the primary treatment and often resolves or significantly reduces the deviation."
+  },
+  {
+    "id": 261,
+    "domain": "refraction",
+    "front": "Astigmatism against the rule, why does it increase with age?",
+    "back": "The cornea tends to flatten in the vertical meridian relative to the horizontal meridian over time due to normal aging changes and eyelid tension effects, shifting a with the rule pattern toward against the rule astigmatism in older adults."
+  },
+  {
+    "id": 262,
+    "domain": "refraction",
+    "front": "Signs that suggest irregular astigmatism rather than regular astigmatism",
+    "back": "Best corrected vision with spectacles remains poor despite an accurate manifest refraction, retinoscopy shows a scissors reflex, and keratometry mires appear distorted or irregular rather than clean and oval. Corneal topography confirms the irregular pattern."
+  },
+  {
+    "id": 263,
+    "domain": "refraction",
+    "front": "Refractive amblyopia risk factors",
+    "back": "High bilateral refractive error (isometropic amblyopia) or significant anisometropia between the two eyes, both of which prevent a clear retinal image from forming during the critical period of visual development in early childhood. Early detection and correction are key to preventing permanent vision loss."
+  },
+  {
+    "id": 264,
+    "domain": "refraction",
+    "front": "Why cycloplegic refraction is standard in a first pediatric exam",
+    "back": "Children have strong accommodative ability that can mask significant hyperopia or produce falsely myopic manifest results, so cycloplegia is needed to reveal the true refractive error and correctly identify amblyopia risk or strabismus causes."
+  },
+  {
+    "id": 265,
+    "domain": "refraction",
+    "front": "Orthokeratology, mechanism for myopia control",
+    "back": "Rigid gas permeable lenses worn overnight reshape the cornea by flattening the central cornea and steepening the midperipheral cornea, temporarily correcting myopia and creating peripheral myopic defocus, which is thought to slow axial elongation in children."
+  },
+  {
+    "id": 266,
+    "domain": "refraction",
+    "front": "Distinguishing simple, compound, and mixed astigmatism",
+    "back": "Simple astigmatism has one principal meridian at emmetropia and the other either myopic or hyperopic. Compound astigmatism has both principal meridians in the same direction, either both myopic or both hyperopic. Mixed astigmatism has one meridian myopic and the other hyperopic."
+  },
+  {
+    "id": 267,
+    "domain": "systemic_disease",
+    "front": "Diabetic retinopathy as the first sign of undiagnosed diabetes",
+    "back": "Microaneurysms, dot and blot hemorrhages, or macular edema found on a routine eye exam can be the first clue that a patient has undiagnosed diabetes, especially in patients with no known history. Refer promptly to primary care for fasting glucose or hemoglobin A1c testing whenever these findings appear without a diabetes history."
+  },
+  {
+    "id": 268,
+    "domain": "systemic_disease",
+    "front": "Mild hypertensive retinopathy findings",
+    "back": "Generalized or focal arteriolar narrowing and mild arteriovenous nicking, without hemorrhages, exudates, or disc edema. These changes reflect chronic vascular changes from long standing elevated blood pressure."
+  },
+  {
+    "id": 269,
+    "domain": "systemic_disease",
+    "front": "Moderate hypertensive retinopathy findings",
+    "back": "Flame shaped or dot blot hemorrhages, cotton wool spots, and hard exudates in addition to arteriolar narrowing and AV nicking. This grade suggests more significant or poorly controlled hypertension and warrants blood pressure follow up with the patient's physician."
+  },
+  {
+    "id": 270,
+    "domain": "systemic_disease",
+    "front": "Severe (malignant) hypertensive retinopathy findings",
+    "back": "All moderate findings plus optic disc edema, indicating malignant hypertension. This is a medical emergency requiring same day referral for urgent blood pressure control since it signals a hypertensive crisis with risk of stroke or other end organ damage."
+  },
+  {
+    "id": 271,
+    "domain": "systemic_disease",
+    "front": "AV nicking, what does it represent?",
+    "back": "Compression and displacement of a retinal venule where it crosses over a thickened, sclerotic retinal arteriole, causing the vein to appear pinched or deflected at the crossing point. It is a sign of chronic hypertensive vascular changes."
+  },
+  {
+    "id": 272,
+    "domain": "systemic_disease",
+    "front": "Thyroid eye disease, classic early signs",
+    "back": "Eyelid retraction (upper lid sitting above the normal limbus position), lid lag on downgaze, and mild proptosis. Conjunctival injection over the horizontal rectus muscle insertions is also common in active inflammatory disease."
+  },
+  {
+    "id": 273,
+    "domain": "systemic_disease",
+    "front": "Thyroid eye disease, sign of vision threatening compressive optic neuropathy",
+    "back": "Decreased color vision, an afferent pupillary defect, and visual field loss from optic nerve compression by enlarged extraocular muscles at the orbital apex. This requires urgent referral for imaging and likely orbital decompression or high dose steroids."
+  },
+  {
+    "id": 274,
+    "domain": "systemic_disease",
+    "front": "Extraocular muscles most commonly enlarged in thyroid eye disease",
+    "back": "The inferior rectus and medial rectus are affected most often, which explains why patients frequently develop restriction and diplopia in upgaze and abduction. This pattern helps differentiate thyroid eye disease from other causes of restrictive strabismus."
+  },
+  {
+    "id": 275,
+    "domain": "systemic_disease",
+    "front": "Rheumatoid arthritis and scleritis, why the connection matters",
+    "back": "Scleritis in a patient with rheumatoid arthritis often signals active systemic vasculitis and increased mortality risk if untreated, not just a local eye problem. Coordinate care with rheumatology since systemic immunosuppression, not just topical treatment, is usually needed."
+  },
+  {
+    "id": 276,
+    "domain": "systemic_disease",
+    "front": "Scleritis vs episcleritis, how to tell them apart",
+    "back": "Scleritis causes deep boring pain that can wake the patient at night and does not blanch with topical phenylephrine, with a violet or bluish hue to the sclera. Episcleritis is mild or asymptomatic, blanches with phenylephrine, and has a brighter red, more superficial appearance."
+  },
+  {
+    "id": 277,
+    "domain": "systemic_disease",
+    "front": "Necrotizing scleritis, why is it especially dangerous?",
+    "back": "It can cause scleral thinning severe enough to risk globe perforation, and is strongly associated with systemic vasculitic disease such as rheumatoid arthritis or granulomatosis with polyangiitis. It requires urgent systemic workup and aggressive systemic immunosuppressive treatment, not just local therapy."
+  },
+  {
+    "id": 278,
+    "domain": "systemic_disease",
+    "front": "Sarcoid uveitis, classic exam findings",
+    "back": "Granulomatous anterior uveitis with mutton fat keratic precipitates, iris nodules (Koeppe or Busacca nodules), and posterior segment findings such as candle wax drippings (perivascular exudates) or multifocal chorioretinal lesions."
+  },
+  {
+    "id": 279,
+    "domain": "systemic_disease",
+    "front": "Candle wax drippings",
+    "back": "Perivascular sheathing and exudates seen along retinal vessels in sarcoid associated retinal vasculitis, named for their waxy dripping appearance. Their presence should prompt systemic workup for sarcoidosis including chest imaging and serum ACE or lysozyme testing."
+  },
+  {
+    "id": 280,
+    "domain": "systemic_disease",
+    "front": "Systemic workup for suspected ocular sarcoidosis",
+    "back": "Chest X-ray or CT to look for hilar lymphadenopathy, serum ACE and lysozyme levels, and sometimes a biopsy of an accessible lesion to confirm noncaseating granulomas. Referral to pulmonology or rheumatology should be coordinated once ocular findings raise suspicion."
+  },
+  {
+    "id": 281,
+    "domain": "systemic_disease",
+    "front": "HIV retinopathy, non-infectious finding",
+    "back": "Cotton wool spots are the most common retinal finding in HIV positive patients, representing microvascular disease from the virus itself rather than an opportunistic infection. They do not require antiviral treatment on their own but reflect the degree of immune compromise."
+  },
+  {
+    "id": 282,
+    "domain": "systemic_disease",
+    "front": "CMV retinitis, classic appearance and at-risk population",
+    "back": "A necrotizing retinitis with dense retinal whitening following the vascular arcades and associated hemorrhage, often described as a pizza pie or cheese and ketchup fundus appearance. It occurs almost exclusively in severely immunocompromised patients, classically HIV patients with CD4 counts under 50."
+  },
+  {
+    "id": 283,
+    "domain": "systemic_disease",
+    "front": "CMV retinitis management urgency",
+    "back": "This is a vision and potentially sight threatening emergency requiring immediate referral to retina and infectious disease for systemic or intravitreal antiviral treatment, since untreated disease progresses rapidly and can cause retinal detachment."
+  },
+  {
+    "id": 284,
+    "domain": "systemic_disease",
+    "front": "Lupus retinal vasculopathy, exam findings",
+    "back": "Cotton wool spots, retinal hemorrhages, and in severe cases retinal vascular occlusions from a vasculopathy rather than true vasculitis. Extensive vaso-occlusive changes correlate with active systemic lupus disease and antiphospholipid antibody involvement."
+  },
+  {
+    "id": 285,
+    "domain": "systemic_disease",
+    "front": "Antiphospholipid antibody syndrome, ocular relevance",
+    "back": "Associated with retinal vascular occlusions, including both arterial and venous occlusions, sometimes in younger patients without typical vascular risk factors. Any young patient with a retinal vein or artery occlusion should be screened for this and other hypercoagulable conditions."
+  },
+  {
+    "id": 286,
+    "domain": "systemic_disease",
+    "front": "Migraine with aura, classic visual symptoms",
+    "back": "A gradually expanding scintillating scotoma or zigzag fortification pattern that slowly moves across the visual field over 20 to 30 minutes, typically followed by a headache. The gradual march and bilateral, cortical nature of the visual disturbance differentiate it from an acute monocular vascular event."
+  },
+  {
+    "id": 287,
+    "domain": "systemic_disease",
+    "front": "How to differentiate migraine aura from a vision-threatening retinal or vascular event",
+    "back": "Migraine aura is typically binocular (present in the visual field of both eyes together since it originates in the visual cortex), evolves gradually over minutes, and resolves completely within an hour. Retinal or vascular events like amaurosis fugax or CRAO are usually monocular, sudden in onset, and do not show a slow marching pattern."
+  },
+  {
+    "id": 288,
+    "domain": "systemic_disease",
+    "front": "Amaurosis fugax, definition and cause",
+    "back": "Sudden, painless, transient monocular vision loss lasting seconds to minutes, most often caused by a small embolus transiently occluding retinal blood flow. It is considered a warning sign for stroke and needs the same urgent carotid and cardiac workup as a completed CRAO."
+  },
+  {
+    "id": 289,
+    "domain": "systemic_disease",
+    "front": "New onset migraine aura symptoms in a patient over 50, what should raise concern?",
+    "back": "New onset visual symptoms resembling migraine aura in an older patient, especially with jaw claudication, scalp tenderness, or systemic symptoms, should raise concern for giant cell arteritis rather than typical migraine, and needs urgent ESR/CRP testing and possible temporal artery biopsy."
+  },
+  {
+    "id": 290,
+    "domain": "systemic_disease",
+    "front": "Giant cell arteritis, classic associated visual symptom",
+    "back": "Sudden painless monocular vision loss from arteritic anterior ischemic optic neuropathy, often preceded by amaurosis fugax episodes. Systemic symptoms include jaw claudication, scalp tenderness, temporal headache, and unintentional weight loss."
+  },
+  {
+    "id": 291,
+    "domain": "systemic_disease",
+    "front": "Giant cell arteritis, urgency of treatment",
+    "back": "Start high dose systemic corticosteroids immediately on clinical suspicion, even before biopsy confirmation, because delay risks irreversible vision loss in the affected eye and rapid, high risk involvement of the fellow eye within days."
+  },
+  {
+    "id": 292,
+    "domain": "systemic_disease",
+    "front": "Connecting a retinal finding to a specific referral timeframe: PDR with active neovascularization",
+    "back": "Refer to retina within days, ideally the same week, for panretinal photocoagulation or anti-VEGF treatment given the high risk of vitreous hemorrhage or tractional retinal detachment if untreated."
+  },
+  {
+    "id": 293,
+    "domain": "systemic_disease",
+    "front": "Connecting a retinal finding to a specific referral timeframe: suspected giant cell arteritis",
+    "back": "Refer for same day emergency evaluation and start high dose oral or intravenous corticosteroids immediately, without waiting for biopsy results, because of the immediate risk to the fellow eye."
+  },
+  {
+    "id": 294,
+    "domain": "systemic_disease",
+    "front": "Connecting a retinal finding to a specific referral timeframe: malignant hypertensive retinopathy with disc edema",
+    "back": "Send the patient for same day emergency blood pressure management, since disc edema in this context signals a hypertensive crisis with risk of stroke, kidney injury, or other systemic organ damage."
+  },
+  {
+    "id": 295,
+    "domain": "systemic_disease",
+    "front": "Connecting a retinal finding to a specific referral timeframe: CMV retinitis",
+    "back": "Refer immediately, same day, to retina and infectious disease, since untreated CMV retinitis can progress to retinal necrosis and detachment within days in an immunocompromised patient."
+  },
+  {
+    "id": 296,
+    "domain": "systemic_disease",
+    "front": "Connecting a retinal finding to a specific referral timeframe: scleritis in a patient with known rheumatoid arthritis",
+    "back": "Refer urgently, within days, to both ophthalmology and rheumatology, since active scleritis in this setting often reflects a systemic vasculitic flare needing systemic immunosuppressive management, not just topical drops."
+  },
+  {
+    "id": 297,
+    "domain": "systemic_disease",
+    "front": "Cotton wool spots, general significance across systemic disease",
+    "back": "Represent focal retinal nerve fiber layer infarcts from microvascular ischemia, seen in diabetes, hypertension, HIV, and lupus among other conditions. They are a nonspecific sign of retinal microvascular compromise and should prompt review of the patient's known systemic conditions."
+  },
+  {
+    "id": 298,
+    "domain": "systemic_disease",
+    "front": "Roth spots, classic association",
+    "back": "Retinal hemorrhages with a pale white or yellow center, classically associated with infective endocarditis, though they can also occur in leukemia, severe anemia, and diabetes. New Roth spots with fever should prompt urgent medical evaluation for endocarditis."
+  },
+  {
+    "id": 299,
+    "domain": "systemic_disease",
+    "front": "Why does an optometrist need a referral timeframe rule rather than just a referral, for systemic-related eye findings?",
+    "back": "Different systemic associated findings carry very different urgency levels: a hypertensive crisis or CMV retinitis needs same day action, while a stable dry AMD patient can wait months for routine follow up. Matching the timeframe to the true risk avoids both dangerous delay and unnecessary emergency overreaction."
+  },
+  {
+    "id": 300,
+    "domain": "systemic_disease",
+    "front": "General approach when a systemic disease sign is found on routine eye exam",
+    "back": "Identify whether the finding suggests an active, progressing process versus a stable chronic change, check for associated symptoms like headache, jaw claudication, or fever, and choose a referral timeframe based on the most urgent possible underlying cause rather than the most likely one."
+  },
+  {
+    "id": 301,
+    "domain": "skills_stations",
+    "front": "What is the correct overall sequence for the biomicroscopy exam?",
+    "back": "Work from anterior to posterior structures: lids and lashes, lid eversion, bulbar and palpebral conjunctiva, sclera and episclera, cornea, anterior chamber, iris, then the crystalline lens. State the structure name out loud before stating the finding for each one."
+  },
+  {
+    "id": 302,
+    "domain": "skills_stations",
+    "front": "Why should you never leave the slit lamp beam on one setting for the whole biomicroscopy exam?",
+    "back": "Different structures need different illumination. Use a wide, dim beam for an overview pass across the lids and conjunctiva, then switch to a narrow, bright beam with high magnification for the cornea and anterior chamber reaction. Never adjusting the beam is a common pitfall that causes subtle anterior chamber cell and flare to be missed."
+  },
+  {
+    "id": 303,
+    "domain": "skills_stations",
+    "front": "What tool is used for upper lid eversion, and what should you examine after everting the lid?",
+    "back": "A cotton-tipped applicator is used to evert the upper lid. Once everted, examine the palpebral conjunctiva for injection, discharge, follicles, or papillae. Skipping this step because it feels rushed under time pressure is a commonly cited pitfall."
+  },
+  {
+    "id": 304,
+    "domain": "skills_stations",
+    "front": "How should the cornea be examined during biomicroscopy?",
+    "back": "Move the slit beam systematically across all quadrants of the cornea, evaluating clarity, epithelium, stroma, endothelium, and any staining pattern. A single static beam position risks missing a focal finding in an untested quadrant."
+  },
+  {
+    "id": 305,
+    "domain": "skills_stations",
+    "front": "What beam setup best demonstrates anterior chamber depth and reaction?",
+    "back": "Use a narrow beam with high magnification to assess anterior chamber depth and to look for cell and flare. This narrow, bright beam configuration is different from the wide overview beam used earlier in the exam."
+  },
+  {
+    "id": 306,
+    "domain": "skills_stations",
+    "front": "What is the correct way to state a biomicroscopy finding out loud?",
+    "back": "State the structure name first, then the finding, for example 'Cornea: clear, no staining.' Vague words like 'OK,' 'fine,' or 'WNL' are not acceptable and are treated as a scoring pitfall."
+  },
+  {
+    "id": 307,
+    "domain": "skills_stations",
+    "front": "What structures come after the anterior chamber in the biomicroscopy sequence?",
+    "back": "After assessing the anterior chamber, examine the iris for color, architecture, transillumination defects, or masses, then finish with the crystalline lens for clarity and position. This keeps the exam moving from front to back of the eye."
+  },
+  {
+    "id": 308,
+    "domain": "skills_stations",
+    "front": "Besides skipping lid eversion, name two other common biomicroscopy pitfalls.",
+    "back": "Describing findings with vague terms instead of clinical language, and never adjusting the beam width or angle so subtle anterior chamber reaction is missed. A third pitfall is forgetting to state out loud which eye was examined."
+  },
+  {
+    "id": 309,
+    "domain": "skills_stations",
+    "front": "Can you change the order of items within the biomicroscopy exam?",
+    "back": "Yes, as long as the order still makes clinical sense, such as moving anterior to posterior. You may also reorder the three skills within the Anterior Segment Skills Station itself."
+  },
+  {
+    "id": 310,
+    "domain": "skills_stations",
+    "front": "What must you state before touching the eye during biomicroscopy overall for the anterior segment station?",
+    "back": "The station requires you to state which eye you are examining and to narrate every structure and finding in the same wording you would use in an actual chart note, avoiding vague summary phrases at any point in the exam."
+  },
+  {
+    "id": 311,
+    "domain": "skills_stations",
+    "front": "What three things must you verbalize before starting 4-mirror gonioscopy?",
+    "back": "State that you would disinfect the gonioscopy lens before use, state that topical anesthetic is instilled in the eye to be examined, and state that a cushioning solution such as Celluvisc is used on the lens for patient comfort. Forgetting any of these verbal steps is a specifically noted pitfall."
+  },
+  {
+    "id": 312,
+    "domain": "skills_stations",
+    "front": "How should the four quadrants be examined during gonioscopy?",
+    "back": "Systematically examine all four quadrants, superior, inferior, nasal, and temporal, rotating the mirror or the lens in the same order every time. This prevents losing track of which quadrant is currently being viewed."
+  },
+  {
+    "id": 313,
+    "domain": "skills_stations",
+    "front": "Why is the inferior angle approach specifically important in gonioscopy?",
+    "back": "Explicitly stating the inferior angle approach and grade is a specifically scored item on the exam. Failing to state it out loud, even if you viewed it, is called out as a common pitfall."
+  },
+  {
+    "id": 314,
+    "domain": "skills_stations",
+    "front": "How do you avoid inducing corneal folds during gonioscopy?",
+    "back": "Steady the lens with your non-dominant hand against the patient's brow and cheek and avoid pressing too hard on the cornea. Excessive pressure induces corneal folds that obscure the angle view."
+  },
+  {
+    "id": 315,
+    "domain": "skills_stations",
+    "front": "How should you center your view of the angle in each gonioscopy quadrant?",
+    "back": "Center the view of the angle in the corresponding mirror for each quadrant rather than viewing off-axis. Say the quadrant name out loud before describing what you see in it."
+  },
+  {
+    "id": 316,
+    "domain": "skills_stations",
+    "front": "What angle structures should you be prepared to identify and state during gonioscopy?",
+    "back": "Identify Schwalbe's line, the trabecular meshwork, the scleral spur, and the ciliary body band, along with any angle findings such as increased pigmentation, peripheral anterior synechiae, or neovascularization."
+  },
+  {
+    "id": 317,
+    "domain": "skills_stations",
+    "front": "What causes tilting of the gonioscopy lens and why is that a problem?",
+    "back": "Tilting usually happens when the lens is not held steady against the brow and cheek with the non-dominant hand. A tilted lens distorts the mirror view and can make quadrant findings unreliable."
+  },
+  {
+    "id": 318,
+    "domain": "skills_stations",
+    "front": "What is the assumed starting condition of the gonioscopy lens on exam day?",
+    "back": "You should assume the gonioscopy lens is already cleaned and ready for use. Even though it is already clean, you must still state aloud that you would disinfect it before use, since this verbal step is scored."
+  },
+  {
+    "id": 319,
+    "domain": "skills_stations",
+    "front": "Name two common pitfalls that specifically affect quadrant tracking in gonioscopy.",
+    "back": "Losing track of which quadrant is currently in view and accidentally skipping one, and applying too much pressure on the cornea which induces folds that obscure the view of that quadrant."
+  },
+  {
+    "id": 320,
+    "domain": "skills_stations",
+    "front": "How is the disinfection and anesthetic verbalization pattern shared between gonioscopy and Goldmann tonometry?",
+    "back": "Both stations assume the instrument tip is already cleaned, but both still require you to state out loud that you would disinfect it before use, and both require stating that topical anesthetic is instilled first. This spoken sequence is scored in both skills."
+  },
+  {
+    "id": 321,
+    "domain": "skills_stations",
+    "front": "What two things must you verbalize before starting Goldmann applanation tonometry?",
+    "back": "State that you would disinfect the tonometer tip before use, and state that topical anesthetic with fluorescein is instilled in the eye to be examined. Both are assumed already prepared but must still be said out loud."
+  },
+  {
+    "id": 322,
+    "domain": "skills_stations",
+    "front": "What is the correct biprism alignment angle for a standard Goldmann tonometry measurement?",
+    "back": "Align the biprism at 0 degrees, or per the manufacturer's red line alignment, for a standard measurement. This alignment must happen before bringing the mires into view."
+  },
+  {
+    "id": 323,
+    "domain": "skills_stations",
+    "front": "What filter and beam setup do you need to visualize the fluorescein mires in Goldmann tonometry?",
+    "back": "Use the cobalt blue filter on the slit lamp with an appropriate beam width and angle to visualize the fluorescein mires clearly. Position the slit lamp and patient correctly before attempting touch down."
+  },
+  {
+    "id": 324,
+    "domain": "skills_stations",
+    "front": "When exactly should you take the IOP reading in Goldmann tonometry?",
+    "back": "Read the dial at the moment the inner edges of the two fluorescein semicircles just touch and are equal in size, not before and not while they are still pulsating with the pulse. Reading during pulsation without averaging the touch point is a noted pitfall."
+  },
+  {
+    "id": 325,
+    "domain": "skills_stations",
+    "front": "How should you approach the cornea during Goldmann tonometry touch down?",
+    "back": "Ask the patient to look straight ahead and blink normally first. Approach the cornea centrally and lower the joystick slowly while watching the mires through the eyepiece, not by watching the cornea directly."
+  },
+  {
+    "id": 326,
+    "domain": "skills_stations",
+    "front": "What happens if too much fluorescein is instilled before Goldmann tonometry?",
+    "back": "Excess fluorescein produces thick mires that are hard to read accurately, making it difficult to judge exactly when the inner edges of the semicircles are just touching. Use only enough fluorescein to create a thin, clear mire."
+  },
+  {
+    "id": 327,
+    "domain": "skills_stations",
+    "front": "What must you state out loud at the end of the Goldmann tonometry exam?",
+    "back": "State the measured intraocular pressure in mmHg for the eye examined, using the exact numeric value. Not stating a specific numeric IOP value out loud is listed as a pitfall that costs points."
+  },
+  {
+    "id": 328,
+    "domain": "skills_stations",
+    "front": "What corneal astigmatism condition is assumed for the Goldmann tonometry station?",
+    "back": "You should assume the standardized patient has less than three diopters of corneal cylinder, which allows a standard single alignment measurement without needing an adjusted technique for high astigmatism."
+  },
+  {
+    "id": 329,
+    "domain": "skills_stations",
+    "front": "What are the two most commonly cited verbal-omission pitfalls across gonioscopy and tonometry?",
+    "back": "Forgetting to verbalize the disinfection step, and forgetting to verbalize the anesthetic instillation step, before starting the actual procedure. Both are separately scored verbal items in each skill."
+  },
+  {
+    "id": 330,
+    "domain": "skills_stations",
+    "front": "Besides the numeric reading, what else should you say aloud at the end of Goldmann tonometry?",
+    "back": "State the IOP finding in the same way you would enter it into a patient record, meaning a clear numeric mmHg value tied to the specific eye examined, not a vague description of the measurement."
+  },
+  {
+    "id": 331,
+    "domain": "skills_stations",
+    "front": "Are you allowed to adjust the BIO rheostat during the posterior segment station?",
+    "back": "No. The standardized patient sets the rheostat at a calibrated level and you must not touch or adjust it. Attempting to adjust the rheostat is explicitly listed as not allowed and as a common pitfall."
+  },
+  {
+    "id": 332,
+    "domain": "skills_stations",
+    "front": "What is the required working distance range for BIO?",
+    "back": "Maintain a working distance of about 18 to 25 inches from the patient during binocular indirect ophthalmoscopy. Working outside this range produces a poor or unstable retinal view."
+  },
+  {
+    "id": 333,
+    "domain": "skills_stations",
+    "front": "What specific peripheral structure must be captured during the BIO exam?",
+    "back": "You must obtain at least one peripheral view, from the equator to the ora serrata, that contains at least a partial view of a vortex vein ampulla. This view must be held steadily, not just glimpsed briefly."
+  },
+  {
+    "id": 334,
+    "domain": "skills_stations",
+    "front": "Why does a brief, fleeting peripheral view fail the BIO scoring criteria?",
+    "back": "The peripheral view containing the vortex vein ampulla must be held steadily long enough to be scored. A fleeting view that passes over the area too quickly does not demonstrate an adequate, sustained examination."
+  },
+  {
+    "id": 335,
+    "domain": "skills_stations",
+    "front": "What sweep pattern is recommended for a systematic BIO exam?",
+    "back": "Use a systematic sweep pattern, for example clockwise starting at the optic disc, so no quadrant is skipped under time pressure. This structured approach also makes it easier to narrate findings in a logical order."
+  },
+  {
+    "id": 336,
+    "domain": "skills_stations",
+    "front": "Why must BIO findings be narrated in real time rather than summarized at the end?",
+    "back": "Findings must be verbalized structure by structure as they are viewed. A summary given only at the end does not demonstrate a real-time systematic exam and is treated as a scoring pitfall."
+  },
+  {
+    "id": 337,
+    "domain": "skills_stations",
+    "front": "What is the most common technique error that causes the BIO view to be lost?",
+    "back": "Tilting the condensing lens out of parallel with the iris plane is the most common reason the fundus view is lost. Keep the lens steady and parallel to maintain a stable image."
+  },
+  {
+    "id": 338,
+    "domain": "skills_stations",
+    "front": "What headset checks should be confirmed before beginning the BIO exam?",
+    "back": "Confirm correct headset fit and alignment, including pupillary distance and pantoscopic tilt, before starting the exam. This setup step is a specifically listed scored item, not just a formality."
+  },
+  {
+    "id": 339,
+    "domain": "skills_stations",
+    "front": "What structures must findings be stated for during BIO, beyond the periphery?",
+    "back": "State findings for the optic nerve, the macula, and the retinal vessels as part of the systematic posterior pole through mid-periphery exam. Any peripheral pathology such as holes, tears, lattice degeneration, or pigmentary changes should also be stated where present."
+  },
+  {
+    "id": 340,
+    "domain": "skills_stations",
+    "front": "What sequencing freedom exists for the Posterior Segment Skills Station?",
+    "back": "You may alter the order of the two skills within the station, meaning BIO and the dilated biomicroscopy fundus lens exam can be done in either order, and you may reorder items within a skill as long as the sequence makes clinical sense."
+  },
+  {
+    "id": 341,
+    "domain": "skills_stations",
+    "front": "In the dilated biomicroscopy and fundus lens skill, what is examined first, before the fundus lens is used?",
+    "back": "Without the non-contact fundus lens, examine the crystalline lens with direct illumination, then with retroillumination, followed by the retrolental area and anterior vitreous. This non-lens portion is always done before switching to the fundus lens."
+  },
+  {
+    "id": 342,
+    "domain": "skills_stations",
+    "front": "How do you set up retroillumination of the crystalline lens?",
+    "back": "Set the light source to maximum illumination and position it off-axis from your viewing angle, then slightly defocus so reflected light from the fundus back-illuminates the lens. The light may need to be repositioned as needed to obtain the retroilluminated image."
+  },
+  {
+    "id": 343,
+    "domain": "skills_stations",
+    "front": "What structures must be examined with the non-contact fundus lens?",
+    "back": "Using the fundus lens, examine the posterior vitreous, optic nerve, all four vascular arcades, fovea, and macula. Each of these is separately listed as a scored item."
+  },
+  {
+    "id": 344,
+    "domain": "skills_stations",
+    "front": "Why must the non-contact fundus lens stay centered and parallel to the cornea?",
+    "back": "Keeping the lens centered and parallel to the cornea avoids an off-axis, distorted view that can miss one or more of the four vascular arcades. A tilted or off-center lens is a specifically noted pitfall."
+  },
+  {
+    "id": 345,
+    "domain": "skills_stations",
+    "front": "Why is skipping the retroillumination step considered a significant pitfall?",
+    "back": "Retroillumination and direct illumination are both separately required techniques for examining the crystalline lens. Only using direct illumination and skipping retroillumination entirely means an entire scored item is missed."
+  },
+  {
+    "id": 346,
+    "domain": "skills_stations",
+    "front": "What is a commonly missed step between the non-lens portion and the fundus lens portion of this skill?",
+    "back": "Candidates often rush to the fundus lens portion and never separately examine the retrolental area and anterior vitreous without the lens first. This retrolental step must be done deliberately before switching setups."
+  },
+  {
+    "id": 347,
+    "domain": "skills_stations",
+    "front": "Why are naming a structure and stating a finding both separately important?",
+    "back": "Naming a structure without stating an actual finding for it is a pitfall because the structure and the finding are both separately scored items. Simply pointing out where the macula is is not enough; you must also state what you observed there."
+  },
+  {
+    "id": 348,
+    "domain": "skills_stations",
+    "front": "What order should the crystalline lens and retrolental examination follow, and why?",
+    "back": "Do the non-lens portion, meaning the lens and anterior vitreous, first since it uses a different setup than the fundus lens portion. Then switch to the fundus lens for the posterior vitreous and remaining structures."
+  },
+  {
+    "id": 349,
+    "domain": "skills_stations",
+    "front": "How many vascular arcades must be examined with the fundus lens, and why does centration matter?",
+    "back": "All four vascular arcades must be examined. If the fundus lens view is off-center or tilted, one or more arcades can be missed entirely, which directly costs a scored item."
+  },
+  {
+    "id": 350,
+    "domain": "skills_stations",
+    "front": "What is the general verbal reporting requirement shared across BIO and the fundus lens exam?",
+    "back": "In both posterior segment skills, you must state every structure as you view it and state findings verbally in the same way you would enter them into a patient record, working efficiently without holding the light on one retinal area too long."
+  }
+]

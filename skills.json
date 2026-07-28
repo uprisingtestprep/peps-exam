@@ -1,0 +1,120 @@
+{
+  "anterior_segment_skills": {
+    "key": "anterior_segment_skills",
+    "label": "Anterior Segment Skills Station",
+    "time_min": 15,
+    "overview": "All items are performed on one eye of the standardized patient, chosen by the SP. State every structure as you view it and state your findings verbally in the exact way you would enter them into a patient record. Avoid vague terms like 'OK,' 'fine,' 'WNL,' or 'not bad.' You may alter the order of the three skills within this station, and you may alter the sequence of items within a skill as long as your order makes clinical sense.",
+    "skills": [
+      {
+        "name": "Biomicroscopy",
+        "instructions": "Perform a complete slit lamp examination on one eye. Work systematically from anterior to posterior structures and state each structure and finding aloud as you view it, in the same language you would use in a chart note. You may use a cotton-tipped applicator to assist in everting the upper eyelid.",
+        "items": [
+          "Lids and lashes (position, margin, lash condition, any lesions)",
+          "Lid eversion of the upper lid with a cotton-tipped applicator, examining the palpebral conjunctiva",
+          "Bulbar and palpebral conjunctiva (injection, discharge, follicles/papillae, chemosis)",
+          "Sclera and episclera",
+          "Cornea, examined with the beam moved systematically across all quadrants (clarity, epithelium, stroma, endothelium, any staining pattern)",
+          "Anterior chamber depth and reaction (cell and flare) using a narrow beam with high magnification",
+          "Iris (color, architecture, any transillumination defects or masses)",
+          "Crystalline lens (clarity, position)"
+        ],
+        "technique_notes": "Adjust illumination and magnification for each structure rather than leaving the beam on one setting for the entire exam: a wide, dim beam for an overview pass, then a narrow, bright beam with high magnification for the cornea and anterior chamber. State the structure name before stating the finding, for example 'Cornea: clear, no staining' rather than just 'clear.'",
+        "common_pitfalls": [
+          "Skipping lid eversion because it feels rushed under time pressure",
+          "Describing findings with vague words instead of clinical terminology",
+          "Never adjusting the beam width/angle, so subtle anterior chamber reaction is missed",
+          "Forgetting to state which eye was examined out loud"
+        ]
+      },
+      {
+        "name": "4-Mirror Gonioscopy",
+        "instructions": "Assume the gonioscopy lens is already cleaned and ready for use, but state aloud that you would disinfect it before use. State that anesthetic must be instilled in the eye being examined, and that a cushioning solution (such as Celluvisc) is used to promote comfort during the procedure. Obtain and maintain a clear gonioscopic view of the anterior chamber angle, and perform a systematic examination of all four quadrants.",
+        "items": [
+          "State that you would disinfect the gonioscopy lens before use",
+          "State that topical anesthetic is instilled in the eye to be examined",
+          "State that a cushioning solution is used on the lens for patient comfort",
+          "Obtain and maintain a clear view of the angle without inducing corneal folds from excessive pressure",
+          "Systematically examine all four quadrants (superior, inferior, nasal, temporal)",
+          "Center the view of the angle in the corresponding mirror for each quadrant rather than viewing off-axis",
+          "Identify the iris approach for each quadrant, explicitly stating the inferior angle approach and grade",
+          "State angle structures identified (Schwalbe's line, trabecular meshwork, scleral spur, ciliary body band) and any angle findings (e.g. increased pigmentation, peripheral anterior synechiae, neovascularization)"
+        ],
+        "technique_notes": "Steady the lens with your non-dominant hand against the patient's brow and cheek to avoid tilting, which distorts the mirror view. Rotate the mirror (or rotate the lens) methodically quadrant by quadrant in the same order every time so you do not lose track of which quadrant you are viewing. Say the quadrant name out loud before describing what you see in it.",
+        "common_pitfalls": [
+          "Applying too much pressure on the cornea, inducing folds that obscure the view",
+          "Losing track of which quadrant is currently in view and skipping one",
+          "Failing to explicitly state the inferior angle approach, since this is a specifically scored item",
+          "Forgetting to verbalize the disinfection and anesthetic steps before starting"
+        ]
+      },
+      {
+        "name": "Goldmann Applanation Tonometry",
+        "instructions": "Assume the tonometer probe is already cleaned and ready for use, but state aloud that you would disinfect it before use. Assume the patient has less than three diopters of corneal cylinder. Instill topical anesthetic (with fluorescein) in the eye to be examined and perform Goldmann applanation tonometry, stating your finding verbally in the same way you would enter it in a chart.",
+        "items": [
+          "State that you would disinfect the tonometer tip before use",
+          "State that topical anesthetic with fluorescein is instilled in the eye to be examined",
+          "Align the biprism at the correct angle (0 degrees, or per manufacturer red line alignment) for a standard measurement",
+          "Position the slit lamp and patient correctly, with the cobalt blue filter and appropriate beam width/angle for visualizing the fluorescein mires",
+          "Bring the mires into proper alignment (equal-sized semicircles with the inner edges just touching) before reading the dial",
+          "State the measured intraocular pressure in mmHg for the eye examined"
+        ],
+        "technique_notes": "Ask the patient to look straight ahead and blink normally before touching down. Approach the cornea centrally and lower the joystick slowly while watching the mires through the eyepiece rather than watching the cornea directly. Take the reading at the moment the inner edges of the two fluorescein semicircles just touch, not before or after the pulse-driven pulsation.",
+        "common_pitfalls": [
+          "Applying too much fluorescein, producing thick mires that are hard to read accurately",
+          "Reading the dial while the mires are still pulsating rather than averaging the touch point",
+          "Forgetting to verbalize the disinfection and anesthetic steps before starting",
+          "Not stating a specific numeric IOP value out loud at the end"
+        ]
+      }
+    ]
+  },
+  "posterior_segment_skills": {
+    "key": "posterior_segment_skills",
+    "label": "Posterior Segment Skills Station",
+    "time_min": 15,
+    "overview": "All items are performed on one eye of the standardized patient after dilation, chosen by the SP. State every structure as you view it and state your findings verbally in the exact way you would enter them into a patient record. Work efficiently and avoid holding the light on the same retinal area for an extended time; the SP may blink or ask for a brief break. You may alter the order of the two skills within this station, and you may alter the sequence of items within a skill as long as your order makes clinical sense.",
+    "skills": [
+      {
+        "name": "Binocular Indirect Ophthalmoscopy (BIO)",
+        "instructions": "Perform binocular indirect ophthalmoscopy on one eye of the SP, with the patient seated or reclined per their consent. Do not adjust the BIO rheostat, since the SP sets it at a calibrated level. Maintain a working distance of about 18 to 25 inches. State structures and findings verbally as you view them, including at least one full peripheral view containing at least a partial view of a vortex vein ampulla.",
+        "items": [
+          "Correct headset fit and alignment (pupillary distance, pantoscopic tilt) confirmed before starting",
+          "Systematic examination of the posterior pole through mid-periphery",
+          "At least one peripheral view (from the equator to the ora serrata) containing at least a partial vortex vein ampulla, held steadily and not fleetingly",
+          "Findings stated for the optic nerve, macula, and vessels",
+          "Any peripheral pathology (holes, tears, lattice degeneration, pigmentary changes) stated where present",
+          "Findings verbalized in real time, structure by structure, not summarized only at the end"
+        ],
+        "technique_notes": "Use a systematic sweep pattern (for example, clockwise starting at the disc) so no quadrant is skipped under time pressure. Keep the condensing lens steady and parallel to the iris plane; tilting it is the most common reason the view is lost. Narrate what you are viewing as you go, since a summary given only at the end does not demonstrate a real-time systematic exam.",
+        "common_pitfalls": [
+          "Touching or attempting to adjust the BIO rheostat, which is explicitly not allowed",
+          "A fleeting peripheral view that does not hold long enough to be scored",
+          "Missing the vortex vein ampulla requirement in the periphery view",
+          "Working outside the 18 to 25 inch optimal working distance, producing a poor or unstable view"
+        ]
+      },
+      {
+        "name": "Dilated Biomicroscopy and Non-Contact Fundus Lens Evaluation",
+        "instructions": "Using the biomicroscope without the non-contact fundus lens, properly examine the crystalline lens with both direct illumination and retroillumination, then the retrolental area and anterior vitreous. For retroillumination, set the light source to maximum illumination and move it as needed to obtain the retroilluminated image. Then, using the biomicroscope with a non-contact fundus lens, examine the posterior vitreous, optic nerve, all four vascular arcades, fovea, and macula. All items are performed on one eye. State structures while viewing them and state findings verbally in the same manner as you would enter them in a patient record.",
+        "items": [
+          "Crystalline lens examined with direct illumination",
+          "Crystalline lens examined with retroillumination (light source on maximum illumination, repositioned as needed)",
+          "Retrolental area and anterior vitreous examined without the fundus lens",
+          "Posterior vitreous examined with the non-contact fundus lens",
+          "Optic nerve examined with the non-contact fundus lens",
+          "All four vascular arcades examined with the non-contact fundus lens",
+          "Fovea examined with the non-contact fundus lens",
+          "Macula examined with the non-contact fundus lens",
+          "Findings stated for each structure as it is viewed"
+        ],
+        "technique_notes": "Do the non-lens portion (lens and anterior vitreous) first, since it uses a different setup than the fundus lens portion, then switch to the fundus lens for the posterior structures. For retroillumination, position the light source off-axis from your viewing angle and slightly defocus to let reflected light from the fundus back-illuminate the lens. When switching to the fundus lens, keep the lens centered and parallel to the cornea to avoid an off-axis, distorted view of the arcades and macula.",
+        "common_pitfalls": [
+          "Skipping the retroillumination step entirely and only using direct illumination on the lens",
+          "Rushing to the fundus lens portion and never separately examining the retrolental area/anterior vitreous without it",
+          "An off-center or tilted fundus lens view that misses one or more of the four arcades",
+          "Naming a structure without stating an actual finding for it (a structure and a finding are both separately scored)"
+        ]
+      }
+    ]
+  }
+}
