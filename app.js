@@ -210,7 +210,7 @@ $("reveal-btn").addEventListener("click", () => {
 
   $("case-ancillary").innerHTML = (c.ancillary_tests || []).map(t => `
     <div class="ancillary-item">
-      <strong>${escapeHtml(t.test_name)}</strong> — ${escapeHtml(t.expected_indication)}<br>
+      <strong>${escapeHtml(t.test_name)}</strong>: ${escapeHtml(t.expected_indication)}<br>
       <span class="muted">Result: ${escapeHtml(t.result)}</span>
     </div>`).join("");
 
